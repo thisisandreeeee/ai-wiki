@@ -235,3 +235,8 @@
 - Updated `entities/openai.md`, `entities/nvidia.md`, `entities/google-deepmind.md`, `entities/anthropic.md`, `concepts/ai-in-education.md`, `concepts/formal-verification-for-ai.md`, `concepts/ai-benchmarking.md`, `concepts/frontier-lab-governance.md`, `concepts/agent-reliability-and-operations.md`, `concepts/reliable-data-pipelines.md`, and `index.md`.
 - Existing raw newsletter captures were restored unchanged; only the 8 new captures and refreshed manifest were retained.
 
+## [2026-11-30] lint | 0 issues found
+
+- `/home/janet/.hermes/venvs/ai-wiki/bin/python scripts/lint_wiki.py`: `OK: 157 wiki pages, 372 raw newsletter sources`.
+- `/home/janet/.hermes/venvs/ai-wiki/bin/python -m py_compile scripts/*.py`: passed with no output.
+
