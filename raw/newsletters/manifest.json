@@ -1,23 +1,5 @@
 [
   {
-    "id": "1a1d24080f5afd70",
-    "newsletter": "data-science-weekly",
-    "subject": "Data Science Weekly - Issue 677",
-    "date": "Fri, 13 Nov 2026 00:12:28 +0000",
-    "from": "Data Science Weekly Newsletter <datascienceweekly@substack.com>",
-    "path": "raw/newsletters/data-science-weekly-2026-11-13-data-science-weekly-issue-677.md",
-    "chars": 14491
-  },
-  {
-    "id": "1a1d47fd22a35132",
-    "newsletter": "the-neuron",
-    "subject": "😺 Jensen Huang resigned as Nvidia CEO",
-    "date": "Fri, 13 Nov 2026 10:34:45 +0000 (UTC)",
-    "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-13-jensen-huang-resigned-as-nvidia-ceo.md",
-    "chars": 24456
-  },
-  {
     "id": "1a1f88494177783d",
     "newsletter": "the-neuron",
     "subject": "😺 Would you give Meta's AI your phone?",
@@ -27,13 +9,13 @@
     "chars": 17709
   },
   {
-    "id": "1a1bfa567015bf07",
+    "id": "1a21c9074f077d61",
     "newsletter": "the-neuron",
-    "subject": "😺 Would you trust AI math?",
-    "date": "Mon, 09 Nov 2026 09:30:48 +0000 (UTC)",
+    "subject": "😺 OpenAI claims matrix math's exact limit",
+    "date": "Fri, 27 Nov 2026 10:32:35 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-09-would-you-trust-ai-math.md",
-    "chars": 22113
+    "path": "raw/newsletters/the-neuron-2026-11-27-openai-claims-matrix-math-s-exact-limit.md",
+    "chars": 20047
   },
   {
     "id": "1a1e409252f9c3ad",
@@ -45,13 +27,13 @@
     "chars": 19137
   },
   {
-    "id": "1a1dacd4bcd0fe0e",
+    "id": "1a208081b3cf801a",
     "newsletter": "the-neuron",
-    "subject": "😸 Deep Dive: The Future of Work is Multiplayer",
-    "date": "Sat, 14 Nov 2026 16:03:39 +0000 (UTC)",
+    "subject": "😺 Will OpenAI's rivals sign its AI limits?",
+    "date": "Mon, 23 Nov 2026 10:51:18 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-14-deep-dive-the-future-of-work-is-multiplayer.md",
-    "chars": 17679
+    "path": "raw/newsletters/the-neuron-2026-11-23-will-openai-s-rivals-sign-its-ai-limits.md",
+    "chars": 20064
   },
   {
     "id": "1a1fda8e6dc4c60f",
@@ -63,13 +45,13 @@
     "chars": 1333
   },
   {
-    "id": "1a1e07a2bebb1468",
+    "id": "1a221b623257291f",
     "newsletter": "the-neuron",
-    "subject": "😺 What happens when AI takes a city job?",
-    "date": "Sun, 15 Nov 2026 18:31:03 +0000 (UTC)",
+    "subject": "What could you hand off to AI this week?",
+    "date": "Sat, 28 Nov 2026 10:31:22 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-15-what-happens-when-ai-takes-a-city-job.md",
-    "chars": 16343
+    "path": "raw/newsletters/the-neuron-2026-11-28-what-could-you-hand-off-to-ai-this-week.md",
+    "chars": 1602
   },
   {
     "id": "1a204c0e34ffafd5",
@@ -81,13 +63,13 @@
     "chars": 15730
   },
   {
-    "id": "1a1cf600cf3c0992",
+    "id": "1a228cda8996efdb",
     "newsletter": "the-neuron",
-    "subject": "😺 DNA isn't one recipe, says Google's new AI",
-    "date": "Thu, 12 Nov 2026 10:48:55 +0000 (UTC)",
+    "subject": "😸 Schools are hiding Google’s AI search answers",
+    "date": "Sun, 29 Nov 2026 19:34:43 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-12-dna-isn-t-one-recipe-says-google-s-new-ai.md",
-    "chars": 21409
+    "path": "raw/newsletters/the-neuron-2026-11-29-schools-are-hiding-google-s-ai-search-answers.md",
+    "chars": 15323
   },
   {
     "id": "1a1f36aa622b3656",
@@ -108,22 +90,22 @@
     "chars": 16134
   },
   {
-    "id": "1a1c50407aaf298e",
+    "id": "1a2176b25379feec",
     "newsletter": "the-neuron",
-    "subject": "😺 Anthropic released Claude Fable 5.2",
-    "date": "Tue, 10 Nov 2026 10:32:17 +0000 (UTC)",
+    "subject": "😺 Claude for mayor? Amodei says no.",
+    "date": "Thu, 26 Nov 2026 10:33:44 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-10-anthropic-released-claude-fable-5-2.md",
-    "chars": 21446
+    "path": "raw/newsletters/the-neuron-2026-11-26-claude-for-mayor-amodei-says-no.md",
+    "chars": 17778
   },
   {
-    "id": "1a1c75f703fb4503",
-    "newsletter": "data-elixir",
-    "subject": "Data Elixir - Issue 597",
-    "date": "Tue, 10 Nov 2026 21:31:22 +0000 (UTC)",
-    "from": "Data Elixir <lon@dataelixir.com>",
-    "path": "raw/newsletters/data-elixir-2026-11-10-data-elixir-issue-597.md",
-    "chars": 8242
+    "id": "1a21a1c8b0396726",
+    "newsletter": "data-science-weekly",
+    "subject": "Data Science Weekly - Issue 679",
+    "date": "Thu, 26 Nov 2026 23:06:26 +0000",
+    "from": "Data Science Weekly Newsletter <datascienceweekly@substack.com>",
+    "path": "raw/newsletters/data-science-weekly-2026-11-26-data-science-weekly-issue-679.md",
+    "chars": 14746
   },
   {
     "id": "1a1e9017b9bc1ef5",
@@ -144,13 +126,13 @@
     "chars": 15905
   },
   {
-    "id": "1a1ca2b346b46c53",
+    "id": "1a20d2e0cc6cc035",
     "newsletter": "the-neuron",
-    "subject": "😸 Will Claude join your meeting?",
-    "date": "Wed, 11 Nov 2026 10:33:03 +0000 (UTC)",
+    "subject": "😺 Nvidia’s board said no. Then yes.",
+    "date": "Tue, 24 Nov 2026 10:50:03 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-11-will-claude-join-your-meeting.md",
-    "chars": 19975
+    "path": "raw/newsletters/the-neuron-2026-11-24-nvidia-s-board-said-no-then-yes.md",
+    "chars": 19956
   },
   {
     "id": "1a1ee55bebe399a6",
@@ -160,5 +142,14 @@
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
     "path": "raw/newsletters/the-neuron-2026-11-18-openai-unveils-gpt-6-2-astra-and-sol.md",
     "chars": 20942
+  },
+  {
+    "id": "1a2120bf986de8d5",
+    "newsletter": "the-neuron",
+    "subject": "😺 Google's easy exam still trips top AI",
+    "date": "Wed, 25 Nov 2026 09:31:43 +0000 (UTC)",
+    "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
+    "path": "raw/newsletters/the-neuron-2026-11-25-google-s-easy-exam-still-trips-top-ai.md",
+    "chars": 18350
   }
 ]

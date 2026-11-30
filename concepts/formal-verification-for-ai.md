@@ -1,7 +1,7 @@
 ---
 title: Formal Verification for AI
 created: 2026-11-16
-updated: 2026-11-16
+updated: 2026-11-30
 type: concept
 tags: [ai, research, tooling, trend]
 sources: [raw/newsletters/the-neuron-2026-11-09-would-you-trust-ai-math.md, raw/newsletters/the-neuron-2026-11-10-anthropic-released-claude-fable-5-2.md, raw/newsletters/the-neuron-2026-11-11-will-claude-join-your-meeting.md, raw/newsletters/the-neuron-2026-11-12-dna-isn-t-one-recipe-says-google-s-new-ai.md]
@@ -36,6 +36,12 @@ For security code, statement review must include the properties omitted by the s
 - Can independent teams reproduce the result on unrelated problems rather than only the announced case?
 - Which parts of agent-generated software specifications are trustworthy enough to use as security claims?
 - How should proof artifacts, model contributions, and human mathematical credit be attributed?
+
+## November 2026: exact matrix exponent claim
+
+OpenAI's November preprint claims the matrix-multiplication exponent is exactly 9/4: an upper-bound construction reaches 2.25 while a new lower bound says no formal arithmetic circuit can do better. The practical consequence is not an immediate chatbot speedup; the newsletter says the result concerns enormous matrices and has not yet received named expert review. Lean files reportedly check only the division-free case, so the machine-checked artifact is narrower than the headline claim. [[openai]] [[ai-benchmarking]] [raw/newsletters/the-neuron-2026-11-27-openai-claims-matrix-math-s-exact-limit.md]
+
+This sharpens the translation boundary already present here: a proof assistant can validate a formal derivation, but readers still need to check the exact theorem, assumptions, covered cases, and whether the result has any practical engineering implication.
 
 ## Links
 

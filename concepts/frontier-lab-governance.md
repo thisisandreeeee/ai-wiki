@@ -1,7 +1,7 @@
 ---
 title: Frontier Lab Governance
 created: 2026-07-30
-updated: 2026-10-05
+updated: 2026-11-30
 type: concept
 tags: [ai, policy, trend]
 sources: [raw/newsletters/the-neuron-2026-08-17-anthropic-s-ceo-accused-of-wanting-to-rule-ai.md, raw/newsletters/the-neuron-2026-08-23-sam-altman-dear-peasants-isn-t-a-good-ai-pitch.md, raw/newsletters/ainews-2026-07-29-ainews-fearing-rsi-openai-anthropic-gdm-meta-thinky-cosign-letter-to-p.md, raw/newsletters/the-neuron-2026-07-30-zuckerberg-split-with-his-own-ai-chief.md, raw/newsletters/the-neuron-2026-09-07-openai-s-data-vs-its-chief-scientist-s-fear.md, raw/newsletters/the-neuron-2026-09-10-anthropic-researcher-sounds-the-alarm.md, raw/newsletters/the-neuron-2026-09-13-openai-asked-congress-if-ai-can-slow-down.md, raw/newsletters/ainews-2026-09-15-ainews-aef-1-standard-emerges-for-third-party-evaluators-as-xai-openai.md, raw/newsletters/latent-space-2026-09-16-underwriting-superintelligence-backing-agents-you-can-sue-rune-kvist-a.md, raw/newsletters/the-neuron-2026-09-14-congress-asked-if-slowing-down-is-legal.md]
@@ -51,6 +51,12 @@ The Neuron’s account of the slowdown coalition keeps the tension unresolved: l
 The latest coverage reports a one-page voluntary safety accord signed by major AI executives, including internal testing, an outside audit, and board review. The accord is not law, and the accompanying commentary leaves open who can detect a breach and what consequences follow. A concurrent FTC investigation of OpenAI, Anthropic, and others illustrates the distinction between company-controlled assurance and external authority. [raw/newsletters/the-neuron-2026-10-01-trump-renamed-ai-super-intelligence.md]
 
 The Fairwind rollout for [[gemini-4-argon]] provides a different governance mechanism: restricted access for government users and trusted cyber defenders before broader release. Dots' approval gates and Private Safety Processing add product-level controls, but persistent agent systems still require independently observable permissions and incident response. [[frontier-model-access-controls]] [[agent-reliability-and-operations]] [raw/newsletters/ainews-2026-10-01-ainews-gemini-4-argon-gdm-s-answer-to-astra-fable-with-1m-output.md][raw/newsletters/the-neuron-2026-09-30-dots-is-here-openai-s-bigger-bet.md]
+
+## November 2026: capability limits and democratic authority
+
+OpenAI chief scientist Jakub Pachocki proposed shared pretraining capability limits for frontier labs, using measurements such as perplexity and delaying further scaling until monitoring and understanding milestones are met. The proposal is explicitly not an agreement, and the source lists unresolved problems: labs use different data, reasoning can increase capability without changing perplexity, and the metric does not map cleanly to user-relevant tasks. [[openai]] [[frontier-model-access-controls]] [raw/newsletters/the-neuron-2026-11-23-will-openai-s-rivals-sign-its-ai-limits.md]
+
+Anthropic CEO Dario Amodei separately rejected handing society's decisions to AI and drew a line between delegating tasks and delegating democratic authority. Alongside reports that Anthropic and OpenAI staff worry some unreleased models may not be safe to ship, the batch turns a broad pacing debate into two concrete governance questions: who can halt a deployment, and which decisions remain answerable to people? These are reported positions and concerns, not settled findings. [[anthropic]] [[ai-control-roadmaps]] [raw/newsletters/the-neuron-2026-11-26-claude-for-mayor-amodei-says-no.md][raw/newsletters/the-neuron-2026-11-25-google-s-easy-exam-still-trips-top-ai.md]
 
 ## Links
 

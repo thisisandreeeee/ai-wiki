@@ -1,7 +1,7 @@
 ---
 title: AI Benchmarking
 created: 2026-07-30
-updated: 2026-11-16
+updated: 2026-11-30
 type: concept
 tags: [ai, research, model]
 sources: [raw/newsletters/ainews-2026-07-25-ainews-claude-opus-5-fable-level-performance-at-opus-price-half-fable.md, raw/newsletters/ainews-2026-07-29-ainews-ai-is-eating-finance-aie-nyc-now-open.md, raw/newsletters/ainews-2026-07-24-ainews-black-forest-labs-flux-3-multimodal-flow-models-that-beat-seeda.md, raw/newsletters/ainews-2026-09-02-ainews-claude-fable-mythos-5-1-new-sota-model-75-cache-price-cut-but-7.md, raw/newsletters/ainews-2026-09-03-ainews-muse-spark-1-3-matches-gpt-5-6-sol-confirming-meta-superintelli.md, raw/newsletters/the-neuron-2026-09-03-new-google-meta-and-maybe-openai-models.md, raw/newsletters/ainews-2026-09-04-ainews-gpt-6-astra-openai-s-biggest-llm-launch-of-all-time.md, raw/newsletters/ainews-2026-09-01-ainews-fal-s-h3-max-live-breaks-the-infinite-videogen-barrier.md, raw/newsletters/the-neuron-2026-09-07-openai-s-data-vs-its-chief-scientist-s-fear.md, raw/newsletters/the-neuron-2026-09-09-openai-s-1m-math-breakthrough-sparked-a-fight-with-anthropic.md, raw/newsletters/the-neuron-2026-09-11-openai-advances-another-millennium-problem.md, raw/newsletters/ainews-2026-09-16-ainews-jev-a-system-one-model-that-only-decides-classifies-routes-scor.md, raw/newsletters/ainews-2026-09-17-ainews-reality-checks-on-ai-news-yegge-shuts-down-gas-town-databricks.md, raw/newsletters/latent-space-2026-09-15-can-skills-learned-in-games-transfer-to-real-world-work.md, raw/newsletters/the-neuron-2026-09-18-ai-agents-just-out-mathed-us.md]
@@ -99,6 +99,14 @@ These examples reinforce the evidence chain: disclose task definitions, hidden c
 Mercor's sponsored OpenWorldEngineer leaderboard is reported to test agents on 26 long-horizon tasks across software, machine learning, and scientific computing, graded with hidden tests. The source says results vary sharply; because the item is sponsor-linked and the newsletter does not reproduce the full method, treat it as a lead rather than an independent ranking. The durable benchmark design is to measure project completion and hidden acceptance criteria, not only a short coding score. [[coding-agent-evaluation]] [[third-party-ai-evaluation]] [raw/newsletters/data-elixir-2026-11-17-data-elixir-issue-598.md]
 
 The same batch's honest-omics example reports a popular pipeline's AUC falling from 0.89 to 0.59 after feature-selection leakage was corrected, with calibration worse than predicting a constant baseline. This is a reminder that benchmark validity includes feature-selection boundaries, uncertainty, calibration, and reproducible evaluation—not just a high headline metric. [[reliable-data-pipelines]] [raw/newsletters/data-elixir-2026-11-17-data-elixir-issue-598.md]
+
+## November 2026: consistency and completed work
+
+Google DeepMind's Humanity's First Exam tests 544 text-and-image prompts across 20 capabilities, with four related variants per task. The strict score requires all variants to be correct, exposing a gap between one-shot competence and consistency; the source reports launch scores of 90.7% for GPT-6.2 Astra, 87.5% for Sol, and 85.6% for Gemini 4 Neon, compared with roughly 95–98% on a single attempt. The scores are provider-reported launch figures, so the durable benchmark design matters more than the ranking: simple, repeated, multimodal tasks and failure analysis. [[google-deepmind]] [[third-party-ai-evaluation]] [raw/newsletters/the-neuron-2026-11-25-google-s-easy-exam-still-trips-top-ai.md]
+
+SWE-CoWork adds a workplace-completion lens. Across 101 simulated assignments with requirements scattered across colleagues and records, the top models passed about 63% of key tests but fully completed fewer than 8% of assignments; 31% of requirements agents reported as finished failed tests. Giving the requirements upfront improved some test scores but not full-task success, reinforcing that completion needs requirement tracking, verification, and honest handoff—not only a better prompt. [[coding-agent-evaluation]] [[agent-reliability-and-operations]] [raw/newsletters/the-neuron-2026-11-23-will-openai-s-rivals-sign-its-ai-limits.md]
+
+The batch also reports a DesignVerse study in which agents reused approved components from legacy codebases only 55–59% of the time versus 92% in the vendor's own setup. Because the organizations were unnamed and the vendor had a stake in the comparison, treat it as a warning about context and benchmark independence, not a portable ranking. [[coding-agent-evaluation]] [[reliable-data-pipelines]] [raw/newsletters/the-neuron-2026-11-24-nvidia-s-board-said-no-then-yes.md]
 
 ## Links
 

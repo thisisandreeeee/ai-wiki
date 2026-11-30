@@ -1,7 +1,7 @@
 ---
 title: NVIDIA
 created: 2026-06-23
-updated: 2026-11-16
+updated: 2026-11-30
 type: entity
 tags: [ai, company, model, tooling]
 sources: [raw/newsletters/the-neuron-2026-08-18-why-openai-needed-nvidia-to-co-sign.md, raw/newsletters/ainews-2026-08-21-ainews-poolside-gets-12b-reverse-execuhire-to-nvidia-founders-stay-for.md, raw/newsletters/ainews-2026-06-02-ainews-nvidia-cosmos-3-nemotron-3-ultra-and-rtx-spark.md, raw/newsletters/the-neuron-2026-06-02-nvidia-agents-in-your-laptop.md, raw/newsletters/ainews-2026-06-05-ainews-not-much-happened-today.md, raw/newsletters/the-neuron-2026-07-28-nvidia-s-open-ai-counterpunch.md, raw/newsletters/ainews-2026-07-29-ainews-fearing-rsi-openai-anthropic-gdm-meta-thinky-cosign-letter-to-p.md, raw/newsletters/the-neuron-2026-09-06-openai-linked-agents-hijacked-a-german-wiki.md]
@@ -53,6 +53,12 @@ The immediate business question is not whether CUDA disappears—NVIDIA's softwa
 The Neuron reports Wall Street Journal claims that NVIDIA cultivated Asian data-center partners that rented advanced chips to Chinese customers; one partner, Megaspeed, reportedly arranged nearly $12B in chip orders across 2024 and 2025 and opened an outside-lawyer probe. These are press reports, not findings. The mechanism matters because renting overseas compute can bypass shipment-focused controls: the chips remain in the data center while a customer logs in remotely. [[ai-infrastructure-economics]] [[frontier-model-access-controls]] [raw/newsletters/the-neuron-2026-11-16-nvidia-reportedly-supplied-china-via-asia.md]
 
 The same batch reports renewed proposals to restrict remote access and a Commerce Department interim rule requiring licenses for exports to data centers that might indirectly provide computing access to China or other restricted countries. NVIDIA therefore sits inside a control problem spanning hardware shipments, cloud identity, remote access, and allied supply chains—not only accelerator performance. [raw/newsletters/the-neuron-2026-11-16-nvidia-reportedly-supplied-china-via-asia.md][raw/newsletters/the-neuron-2026-11-20-would-you-give-meta-s-ai-your-phone.md]
+
+## November 2026: leadership reversal and export pressure
+
+NVIDIA's board reportedly reinstated Jensen Huang as president, CEO, and director five days after rejecting his proposed return. CFO Colette Kress remains CFO and Harvey Jones remains board chair; the independent investigation connected to Huang's earlier resignation was still ongoing, so reinstatement was not a final finding or blanket exoneration. The source also reports a $115.8B quarter under Kress, a sharp share-price reversal, and upcoming congressional interviews. [[frontier-lab-governance]] [[ai-infrastructure-economics]] [raw/newsletters/the-neuron-2026-11-24-nvidia-s-board-said-no-then-yes.md]
+
+A separate report says NVIDIA told partners to halt server shipments to Malaysia, Singapore, Thailand, and Indonesia after tighter U.S. export controls. This extends the existing control problem from physical shipment to regional data-center access, remote compute, and allied supply chains; the report is not an official finding of wrongdoing. [[frontier-model-access-controls]] [[ai-infrastructure-economics]] [raw/newsletters/the-neuron-2026-11-27-openai-claims-matrix-math-s-exact-limit.md]
 
 ## Links
 
