@@ -227,3 +227,11 @@
 - Updated `entities/anthropic.md`, `entities/astra.md`, `entities/meta.md`, `entities/nvidia.md`, `entities/openai.md`, `concepts/agent-memory.md`, `concepts/agent-reliability-and-operations.md`, `concepts/agentic-knowledge-work.md`, `concepts/ai-benchmarking.md`, `concepts/ai-cybersecurity.md`, `concepts/ai-for-science.md`, `concepts/reliable-data-pipelines.md`, and `index.md`.
 - Preserved existing raw newsletter captures unchanged; retained the 9 new captures and refreshed manifest.
 
+## [2026-11-30] ingest | Weekly newsletter batch
+
+- Fetched 17 Gmail newsletter items; 8 were new raw newsletter sources dated 2026-11-23 through 2026-11-29. `raw/newsletters/manifest.json` was refreshed.
+- New raw sources: `raw/newsletters/data-science-weekly-2026-11-26-data-science-weekly-issue-679.md`, `raw/newsletters/the-neuron-2026-11-23-will-openai-s-rivals-sign-its-ai-limits.md`, `raw/newsletters/the-neuron-2026-11-24-nvidia-s-board-said-no-then-yes.md`, `raw/newsletters/the-neuron-2026-11-25-google-s-easy-exam-still-trips-top-ai.md`, `raw/newsletters/the-neuron-2026-11-26-claude-for-mayor-amodei-says-no.md`, `raw/newsletters/the-neuron-2026-11-27-openai-claims-matrix-math-s-exact-limit.md`, `raw/newsletters/the-neuron-2026-11-28-what-could-you-hand-off-to-ai-this-week.md`, and `raw/newsletters/the-neuron-2026-11-29-schools-are-hiding-google-s-ai-search-answers.md`.
+- Created `queries/weekly-briefing-2026-11-30.md`.
+- Updated `entities/openai.md`, `entities/nvidia.md`, `entities/google-deepmind.md`, `entities/anthropic.md`, `concepts/ai-in-education.md`, `concepts/formal-verification-for-ai.md`, `concepts/ai-benchmarking.md`, `concepts/frontier-lab-governance.md`, `concepts/agent-reliability-and-operations.md`, `concepts/reliable-data-pipelines.md`, and `index.md`.
+- Existing raw newsletter captures were restored unchanged; only the 8 new captures and refreshed manifest were retained.
+
