@@ -1,7 +1,7 @@
 ---
 title: Google DeepMind
 created: 2026-06-21
-updated: 2026-11-16
+updated: 2026-11-30
 type: entity
 tags: [ai, company, research, policy]
 sources: [raw/newsletters/the-neuron-2026-06-21-how-deepmind-would-stop-rogue-agents.md, raw/newsletters/ainews-2026-06-11-ainews-open-models-model-labs-vs-agent-labs-and-what-s-untrainable-sar.md, raw/newsletters/latent-space-2026-06-18-the-professor-of-outputmaxxing-anjney-midha-amp.md, raw/newsletters/the-neuron-2026-06-25-chatgpt-s-secret-advantage.md, raw/newsletters/ainews-2026-06-26-ainews-openai-reports-median-internal-codex-output-tokens-grew-56x-in.md, raw/newsletters/the-neuron-2026-06-26-ai-is-making-your-next-apple-device-cost-more.md, raw/newsletters/the-neuron-2026-06-28-openai-vs-washington-over-gpt-5-6.md, raw/newsletters/ainews-2026-08-06-ainews-jeff-sanjay-oriol-and-quoc-depart-deepmind-demis-to-chair-koray.md, raw/newsletters/ainews-2026-08-14-ainews-gemini-3-7-flash-brings-gdm-back-to-the-forefront.md, raw/newsletters/the-neuron-2026-09-13-openai-asked-congress-if-ai-can-slow-down.md, raw/newsletters/the-neuron-2026-09-08-ai-drug-reversed-aging-markers.md]
@@ -73,6 +73,12 @@ These projects extend the lab’s existing science-and-control identity: biologi
 DeepMind's AlphaGenome 2 predicts how a DNA variant affects different cell types rather than treating a tissue as one undifferentiated signal. The Neuron reports a 1-million-letter input window, training on more than 100 million cell profiles across 68 human and mouse tissues, and improved variant-detection and effect-direction results on DeepMind's evaluations. It is research-only and not clinically validated; outside-lab replication on unseen cells and regions remains the important test. [[ai-for-science]] [[ai-healthcare]] [raw/newsletters/the-neuron-2026-11-12-dna-isn-t-one-recipe-says-google-s-new-ai.md]
 
 The same batch reports AI agents proving security properties of Signal's production code in Lean. This is a second example of models producing a checkable artifact, but formal verification still depends on whether the formal statement faithfully captures the intended real-world claim. [[formal-verification-for-ai]] [raw/newsletters/the-neuron-2026-11-11-will-claude-join-your-meeting.md]
+
+## November 2026: consistency evaluation and agentic compute
+
+Google DeepMind launched Humanity's First Exam, a benchmark of 544 text-and-image questions across 20 foundational capabilities. Each task has four related variants, and a model must answer all of them correctly; the reported launch scores were 90.7% for GPT-6.2 Astra, 87.5% for Sol, and 85.6% for Gemini 4 Neon, versus roughly 95–98% on a single attempt. The benchmark is designed to expose inconsistency on apparently easy tasks, with the newsletter reporting visual perception as the main source of errors in the technical report. These are launch figures, not an independent ranking. [[ai-benchmarking]] [[third-party-ai-evaluation]] [raw/newsletters/the-neuron-2026-11-25-google-s-easy-exam-still-trips-top-ai.md]
+
+The same batch reports that AI agents now control part of the compute used for Gemini experiments, while DeepMind's VP said full recursive self-improvement remains distant. The signal is operational rather than a claim of autonomous research: agents can participate in experiment infrastructure before they can reliably redesign the entire research loop. [[recursive-self-improvement]] [[ai-control-roadmaps]] [raw/newsletters/the-neuron-2026-11-26-claude-for-mayor-amodei-says-no.md]
 
 ## Links
 
