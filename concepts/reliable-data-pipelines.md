@@ -1,7 +1,7 @@
 ---
 title: Reliable Data Pipelines
 created: 2026-06-21
-updated: 2026-11-30
+updated: 2026-12-07
 type: concept
 tags: [data-engineering, data-science, tooling]
 sources: [raw/newsletters/data-elixir-2026-06-16-data-elixir-issue-577.md, raw/newsletters/data-science-weekly-2026-06-11-data-science-weekly-issue-655.md, raw/newsletters/data-science-weekly-2026-06-18-data-science-weekly-issue-656.md]
@@ -45,6 +45,12 @@ The batch also pairs practical and statistical failure modes. A worked honest-om
 Data Science Weekly's new issue highlights a failure mode in randomized trials: comparing outcomes only among patients who survive long enough to be measured can produce a convincing treatment effect even when the treatment has no effect. Equal survival between groups is not enough to falsify the assumptions behind the comparison. The durable pipeline lesson is to preserve the estimand, missingness or survival mechanism, and assumptions that connect observed data to the causal question. [[ai-benchmarking]] [[agent-reliability-and-operations]] [raw/newsletters/data-science-weekly-2026-11-26-data-science-weekly-issue-679.md]
 
 The same issue links model self-rewriting, permutation tests, ZSTD compression, and transaction-history foundation models. These are leads rather than synthesized claims here; the common evaluation requirement is to retain the data-generating assumptions, compare against a meaningful baseline, and inspect what the system may have changed or discarded. [[recursive-self-improvement]] [[reliable-data-pipelines]] [raw/newsletters/data-science-weekly-2026-11-26-data-science-weekly-issue-679.md]
+
+## December 2026: uncertainty and semantic context stay in the loop
+
+Data Elixir's new selections reinforce two pipeline requirements. Uncertainty estimates depend on modeling choices and should be faithful when decisions rely on them; and a chart can reverse the apparent story when conditional probabilities are shown as survival curves. The practical implication is to preserve assumptions, denominators, subgroup definitions, and uncertainty rather than handing an agent a single cleaned number. [[ai-benchmarking]] [raw/newsletters/data-elixir-2026-12-01-data-elixir-issue-599.md]
+
+The same issue points to shared business definitions and deterministic SQL as a safeguard when an AI agent, BI dashboard, and spreadsheet could otherwise return different answers for the same metric. Data Science Weekly's paper2agent experiment adds a workflow caution: turning a peer-reviewed analysis method into a chatty agent can reproduce a complex analysis, but the effort and value of the wrapper still need evaluation. [[semantic-layer-for-ai]] [[agent-reliability-and-operations]] [raw/newsletters/data-elixir-2026-12-01-data-elixir-issue-599.md][raw/newsletters/data-science-weekly-2026-12-04-data-science-weekly-issue-680.md]
 
 ## Links
 

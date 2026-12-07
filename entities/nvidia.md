@@ -1,7 +1,7 @@
 ---
 title: NVIDIA
 created: 2026-06-23
-updated: 2026-11-30
+updated: 2026-12-07
 type: entity
 tags: [ai, company, model, tooling]
 sources: [raw/newsletters/the-neuron-2026-08-18-why-openai-needed-nvidia-to-co-sign.md, raw/newsletters/ainews-2026-08-21-ainews-poolside-gets-12b-reverse-execuhire-to-nvidia-founders-stay-for.md, raw/newsletters/ainews-2026-06-02-ainews-nvidia-cosmos-3-nemotron-3-ultra-and-rtx-spark.md, raw/newsletters/the-neuron-2026-06-02-nvidia-agents-in-your-laptop.md, raw/newsletters/ainews-2026-06-05-ainews-not-much-happened-today.md, raw/newsletters/the-neuron-2026-07-28-nvidia-s-open-ai-counterpunch.md, raw/newsletters/ainews-2026-07-29-ainews-fearing-rsi-openai-anthropic-gdm-meta-thinky-cosign-letter-to-p.md, raw/newsletters/the-neuron-2026-09-06-openai-linked-agents-hijacked-a-german-wiki.md]
@@ -59,6 +59,10 @@ The same batch reports renewed proposals to restrict remote access and a Commerc
 NVIDIA's board reportedly reinstated Jensen Huang as president, CEO, and director five days after rejecting his proposed return. CFO Colette Kress remains CFO and Harvey Jones remains board chair; the independent investigation connected to Huang's earlier resignation was still ongoing, so reinstatement was not a final finding or blanket exoneration. The source also reports a $115.8B quarter under Kress, a sharp share-price reversal, and upcoming congressional interviews. [[frontier-lab-governance]] [[ai-infrastructure-economics]] [raw/newsletters/the-neuron-2026-11-24-nvidia-s-board-said-no-then-yes.md]
 
 A separate report says NVIDIA told partners to halt server shipments to Malaysia, Singapore, Thailand, and Indonesia after tighter U.S. export controls. This extends the existing control problem from physical shipment to regional data-center access, remote compute, and allied supply chains; the report is not an official finding of wrongdoing. [[frontier-model-access-controls]] [[ai-infrastructure-economics]] [raw/newsletters/the-neuron-2026-11-27-openai-claims-matrix-math-s-exact-limit.md]
+
+## December 2026: compliance and export-control pressure
+
+NVIDIA announced new compliance and security leadership as scrutiny over restricted chips in China increased. The Neuron later reported that Jensen Huang acknowledged chip smuggling to China in testimony, while also preserving caveats about the scope of the admission and NVIDIA's stated security commitments. These reports do not establish an official finding of wrongdoing, but they extend NVIDIA's existing governance problem from product performance into the control of hardware, intermediaries, and remote compute access. [[frontier-model-access-controls]] [[ai-infrastructure-economics]] [raw/newsletters/the-neuron-2026-12-01-anthropic-and-openai-want-ai-speed-limits.md][raw/newsletters/the-neuron-2026-12-04-is-your-phone-ready-for-med-ai.md]
 
 ## Links
 
