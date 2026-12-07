@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog. Every wiki page is listed under its type with a one-line summary.  
-> Last updated: 2026-11-30 | Total pages: 157
+> Last updated: 2026-12-07 | Total pages: 160
 
 ## Entities
 
@@ -11,6 +11,7 @@
 - [[astra]] — OpenAI model program linked to proof-producing scientific research and heightened cyber-capability controls.
 - [[baseten]] — Inference platform illustrating cache-aware routing, speculative decoding, model serving, and dedicated deployments.
 - [[black-forest-labs]] — FLUX 3 lab connecting multimodal generation with robotics and physical-world modeling.
+- [[cellgemma]] — Google DeepMind's open model for predicting cell responses to drug perturbations and prioritizing experiments.
 - [[chai-discovery]] — BioAI company using structural and binding models to design molecules with pharma feedback loops.
 - [[claude-duet]] — Anthropic's proactive cloud agent for background checks, connected apps, and approval-gated external actions.
 - [[claude-fable-5]] — Anthropic's public Mythos-class model and the corpus’s central case study in gated frontier capability.
@@ -52,6 +53,7 @@
 - [[mimo-v2-6-pro]] — Xiaomi's reported trillion-parameter open-weight omnimodal model emphasizing long context and open post-training environments.
 - [[mistral-large-4]] — Reported large multimodal open-weight MoE with 1T total and 49B active parameters.
 - [[mai-dxo]] — Microsoft's multi-agent diagnostic orchestrator reported to outperform physicians on simulated sequential medical cases.
+- [[medgemma-2]] — Google's open health model with a smaller variant designed for offline, on-device healthcare applications.
 - [[modal]] — AI cloud platform illustrating how infrastructure is being redesigned for agent-native workloads.
 - [[moshi]] — Commodity-trading recommendation engine combining market data, private sources, document extraction, and portfolio-specific signals.
 - [[muse-charm]] — Meta's reported pocket-sized personal-agent interface connecting glasses, voice, and authorized cloud actions.
