@@ -1,12 +1,12 @@
 [
   {
-    "id": "1a1f88494177783d",
+    "id": "1a2409ca18ea8622",
     "newsletter": "the-neuron",
-    "subject": "😺 Would you give Meta's AI your phone?",
-    "date": "Fri, 20 Nov 2026 10:32:56 +0000 (UTC)",
+    "subject": "😺 Is your phone ready for med AI?",
+    "date": "Fri, 04 Dec 2026 10:32:15 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-20-would-you-give-meta-s-ai-your-phone.md",
-    "chars": 17709
+    "path": "raw/newsletters/the-neuron-2026-12-04-is-your-phone-ready-for-med-ai.md",
+    "chars": 16636
   },
   {
     "id": "1a21c9074f077d61",
@@ -18,13 +18,13 @@
     "chars": 20047
   },
   {
-    "id": "1a1e409252f9c3ad",
-    "newsletter": "the-neuron",
-    "subject": "😺 Nvidia reportedly supplied China via Asia",
-    "date": "Mon, 16 Nov 2026 11:04:21 +0000 (UTC)",
-    "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-16-nvidia-reportedly-supplied-china-via-asia.md",
-    "chars": 19137
+    "id": "1a23e61019ff9502",
+    "newsletter": "data-science-weekly",
+    "subject": "Data Science Weekly - Issue 680",
+    "date": "Fri, 4 Dec 2026 00:07:29 +0000",
+    "from": "Data Science Weekly Newsletter <datascienceweekly@substack.com>",
+    "path": "raw/newsletters/data-science-weekly-2026-12-04-data-science-weekly-issue-680.md",
+    "chars": 12599
   },
   {
     "id": "1a208081b3cf801a",
@@ -36,13 +36,22 @@
     "chars": 20064
   },
   {
-    "id": "1a1fda8e6dc4c60f",
+    "id": "1a22c0668698fbe2",
     "newsletter": "the-neuron",
-    "subject": "Office Hours (AI edition) are in session 🤖",
-    "date": "Sat, 21 Nov 2026 10:31:04 +0000 (UTC)",
+    "subject": "😺 Your AI’s side gig? Treatments for rare diseases.",
+    "date": "Mon, 30 Nov 2026 10:35:35 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-21-office-hours-ai-edition-are-in-session.md",
-    "chars": 1333
+    "path": "raw/newsletters/the-neuron-2026-11-30-your-ai-s-side-gig-treatments-for-rare-diseases.md",
+    "chars": 14706
+  },
+  {
+    "id": "1a245c1f6a3df957",
+    "newsletter": "the-neuron",
+    "subject": "Are you the person who shows everyone what AI can actually do?",
+    "date": "Sat, 05 Dec 2026 10:31:08 +0000 (UTC)",
+    "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
+    "path": "raw/newsletters/the-neuron-2026-12-05-are-you-the-person-who-shows-everyone-what-ai-can-actually-do.md",
+    "chars": 1262
   },
   {
     "id": "1a221b623257291f",
@@ -54,13 +63,13 @@
     "chars": 1602
   },
   {
-    "id": "1a204c0e34ffafd5",
+    "id": "1a24cda7753bc36e",
     "newsletter": "the-neuron",
-    "subject": "😺 Anthropic’s founders sold nearly $2B",
-    "date": "Sun, 22 Nov 2026 19:34:38 +0000 (UTC)",
+    "subject": "😺 What $100M buys nonprofits beyond AI tools",
+    "date": "Sun, 06 Dec 2026 19:35:10 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-22-anthropic-s-founders-sold-nearly-2b.md",
-    "chars": 15730
+    "path": "raw/newsletters/the-neuron-2026-12-06-what-100m-buys-nonprofits-beyond-ai-tools.md",
+    "chars": 18944
   },
   {
     "id": "1a228cda8996efdb",
@@ -72,22 +81,13 @@
     "chars": 15323
   },
   {
-    "id": "1a1f36aa622b3656",
+    "id": "1a23b761c4073725",
     "newsletter": "the-neuron",
-    "subject": "😸 Anthropic priced its IPO at $83 a share",
-    "date": "Thu, 19 Nov 2026 10:46:46 +0000 (UTC)",
+    "subject": "😺 8 tech giants want new encryption",
+    "date": "Thu, 03 Dec 2026 10:32:04 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-19-anthropic-priced-its-ipo-at-83-a-share.md",
-    "chars": 17522
-  },
-  {
-    "id": "1a1f43eb6383d481",
-    "newsletter": "data-science-weekly",
-    "subject": "Data Science Weekly - Issue 678",
-    "date": "Thu, 19 Nov 2026 14:38:10 +0000",
-    "from": "Data Science Weekly Newsletter <datascienceweekly@substack.com>",
-    "path": "raw/newsletters/data-science-weekly-2026-11-19-data-science-weekly-issue-678.md",
-    "chars": 16134
+    "path": "raw/newsletters/the-neuron-2026-12-03-8-tech-giants-want-new-encryption.md",
+    "chars": 17866
   },
   {
     "id": "1a2176b25379feec",
@@ -108,22 +108,22 @@
     "chars": 14746
   },
   {
-    "id": "1a1e9017b9bc1ef5",
+    "id": "1a230f22a7f9a337",
     "newsletter": "the-neuron",
-    "subject": "😺 California vs OpenAI: the rogue AI lawsuit",
-    "date": "Tue, 17 Nov 2026 10:15:49 +0000 (UTC)",
+    "subject": "😺 Anthropic and OpenAI want AI speed limits",
+    "date": "Tue, 01 Dec 2026 09:31:46 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-17-california-vs-openai-the-rogue-ai-lawsuit.md",
-    "chars": 19967
+    "path": "raw/newsletters/the-neuron-2026-12-01-anthropic-and-openai-want-ai-speed-limits.md",
+    "chars": 17291
   },
   {
-    "id": "1a1eab6748511a58",
+    "id": "1a2335f4495b7d27",
     "newsletter": "data-elixir",
-    "subject": "Data Elixir - Issue 598",
-    "date": "Tue, 17 Nov 2026 18:13:04 +0000 (UTC)",
+    "subject": "Data Elixir - Issue 599",
+    "date": "Tue, 01 Dec 2026 20:30:39 +0000 (UTC)",
     "from": "\"lon@dataelixir.com\" <lon@dataelixir.com>",
-    "path": "raw/newsletters/data-elixir-2026-11-17-data-elixir-issue-598.md",
-    "chars": 15905
+    "path": "raw/newsletters/data-elixir-2026-12-01-data-elixir-issue-599.md",
+    "chars": 15167
   },
   {
     "id": "1a20d2e0cc6cc035",
@@ -135,13 +135,13 @@
     "chars": 19956
   },
   {
-    "id": "1a1ee55bebe399a6",
+    "id": "1a2364f75f8bf414",
     "newsletter": "the-neuron",
-    "subject": "😺 OpenAI unveils GPT-6.2 Astra and Sol",
-    "date": "Wed, 18 Nov 2026 11:05:57 +0000 (UTC)",
+    "subject": "😺 How Google turned cells into sentences",
+    "date": "Wed, 02 Dec 2026 10:31:45 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-18-openai-unveils-gpt-6-2-astra-and-sol.md",
-    "chars": 20942
+    "path": "raw/newsletters/the-neuron-2026-12-02-how-google-turned-cells-into-sentences.md",
+    "chars": 19474
   },
   {
     "id": "1a2120bf986de8d5",

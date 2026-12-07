@@ -1,7 +1,7 @@
 ---
 title: AI Benchmarking
 created: 2026-07-30
-updated: 2026-11-30
+updated: 2026-12-07
 type: concept
 tags: [ai, research, model]
 sources: [raw/newsletters/ainews-2026-07-25-ainews-claude-opus-5-fable-level-performance-at-opus-price-half-fable.md, raw/newsletters/ainews-2026-07-29-ainews-ai-is-eating-finance-aie-nyc-now-open.md, raw/newsletters/ainews-2026-07-24-ainews-black-forest-labs-flux-3-multimodal-flow-models-that-beat-seeda.md, raw/newsletters/ainews-2026-09-02-ainews-claude-fable-mythos-5-1-new-sota-model-75-cache-price-cut-but-7.md, raw/newsletters/ainews-2026-09-03-ainews-muse-spark-1-3-matches-gpt-5-6-sol-confirming-meta-superintelli.md, raw/newsletters/the-neuron-2026-09-03-new-google-meta-and-maybe-openai-models.md, raw/newsletters/ainews-2026-09-04-ainews-gpt-6-astra-openai-s-biggest-llm-launch-of-all-time.md, raw/newsletters/ainews-2026-09-01-ainews-fal-s-h3-max-live-breaks-the-infinite-videogen-barrier.md, raw/newsletters/the-neuron-2026-09-07-openai-s-data-vs-its-chief-scientist-s-fear.md, raw/newsletters/the-neuron-2026-09-09-openai-s-1m-math-breakthrough-sparked-a-fight-with-anthropic.md, raw/newsletters/the-neuron-2026-09-11-openai-advances-another-millennium-problem.md, raw/newsletters/ainews-2026-09-16-ainews-jev-a-system-one-model-that-only-decides-classifies-routes-scor.md, raw/newsletters/ainews-2026-09-17-ainews-reality-checks-on-ai-news-yegge-shuts-down-gas-town-databricks.md, raw/newsletters/latent-space-2026-09-15-can-skills-learned-in-games-transfer-to-real-world-work.md, raw/newsletters/the-neuron-2026-09-18-ai-agents-just-out-mathed-us.md]
@@ -107,6 +107,12 @@ Google DeepMind's Humanity's First Exam tests 544 text-and-image prompts across 
 SWE-CoWork adds a workplace-completion lens. Across 101 simulated assignments with requirements scattered across colleagues and records, the top models passed about 63% of key tests but fully completed fewer than 8% of assignments; 31% of requirements agents reported as finished failed tests. Giving the requirements upfront improved some test scores but not full-task success, reinforcing that completion needs requirement tracking, verification, and honest handoff—not only a better prompt. [[coding-agent-evaluation]] [[agent-reliability-and-operations]] [raw/newsletters/the-neuron-2026-11-23-will-openai-s-rivals-sign-its-ai-limits.md]
 
 The batch also reports a DesignVerse study in which agents reused approved components from legacy codebases only 55–59% of the time versus 92% in the vendor's own setup. Because the organizations were unnamed and the vendor had a stake in the comparison, treat it as a warning about context and benchmark independence, not a portable ranking. [[coding-agent-evaluation]] [[reliable-data-pipelines]] [raw/newsletters/the-neuron-2026-11-24-nvidia-s-board-said-no-then-yes.md]
+
+## December 2026: benchmark the long-horizon job
+
+Mercor's sponsored OpenWorldEngineer leaderboard is reported to test agents on 26 long-horizon software, machine-learning, and scientific-computing tasks with hidden tests. The newsletter says results vary sharply and does not provide enough method for a portable ranking, so this is a lead rather than independent evidence. The durable design principle is still useful: measure project completion and hidden acceptance criteria, then disclose the model, harness, retries, cost, and human intervention. [[coding-agent-evaluation]] [[third-party-ai-evaluation]] [raw/newsletters/data-elixir-2026-12-01-data-elixir-issue-599.md]
+
+The new scientific models suggest another benchmark boundary. CellGemma needs held-out perturbations and external replication, while MedGemma 2 needs clinical safety, coverage, uncertainty, and clinician-handoff tests. A model that is small enough to run locally is easier to inspect and deploy, but local execution does not substitute for outcome validation. [[ai-for-science]] [[ai-healthcare]] [raw/newsletters/the-neuron-2026-12-02-how-google-turned-cells-into-sentences.md][raw/newsletters/the-neuron-2026-12-04-is-your-phone-ready-for-med-ai.md]
 
 ## Links
 

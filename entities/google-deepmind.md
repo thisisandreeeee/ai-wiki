@@ -1,7 +1,7 @@
 ---
 title: Google DeepMind
 created: 2026-06-21
-updated: 2026-11-30
+updated: 2026-12-07
 type: entity
 tags: [ai, company, research, policy]
 sources: [raw/newsletters/the-neuron-2026-06-21-how-deepmind-would-stop-rogue-agents.md, raw/newsletters/ainews-2026-06-11-ainews-open-models-model-labs-vs-agent-labs-and-what-s-untrainable-sar.md, raw/newsletters/latent-space-2026-06-18-the-professor-of-outputmaxxing-anjney-midha-amp.md, raw/newsletters/the-neuron-2026-06-25-chatgpt-s-secret-advantage.md, raw/newsletters/ainews-2026-06-26-ainews-openai-reports-median-internal-codex-output-tokens-grew-56x-in.md, raw/newsletters/the-neuron-2026-06-26-ai-is-making-your-next-apple-device-cost-more.md, raw/newsletters/the-neuron-2026-06-28-openai-vs-washington-over-gpt-5-6.md, raw/newsletters/ainews-2026-08-06-ainews-jeff-sanjay-oriol-and-quoc-depart-deepmind-demis-to-chair-koray.md, raw/newsletters/ainews-2026-08-14-ainews-gemini-3-7-flash-brings-gdm-back-to-the-forefront.md, raw/newsletters/the-neuron-2026-09-13-openai-asked-congress-if-ai-can-slow-down.md, raw/newsletters/the-neuron-2026-09-08-ai-drug-reversed-aging-markers.md]
@@ -79,6 +79,12 @@ The same batch reports AI agents proving security properties of Signal's product
 Google DeepMind launched Humanity's First Exam, a benchmark of 544 text-and-image questions across 20 foundational capabilities. Each task has four related variants, and a model must answer all of them correctly; the reported launch scores were 90.7% for GPT-6.2 Astra, 87.5% for Sol, and 85.6% for Gemini 4 Neon, versus roughly 95–98% on a single attempt. The benchmark is designed to expose inconsistency on apparently easy tasks, with the newsletter reporting visual perception as the main source of errors in the technical report. These are launch figures, not an independent ranking. [[ai-benchmarking]] [[third-party-ai-evaluation]] [raw/newsletters/the-neuron-2026-11-25-google-s-easy-exam-still-trips-top-ai.md]
 
 The same batch reports that AI agents now control part of the compute used for Gemini experiments, while DeepMind's VP said full recursive self-improvement remains distant. The signal is operational rather than a claim of autonomous research: agents can participate in experiment infrastructure before they can reliably redesign the entire research loop. [[recursive-self-improvement]] [[ai-control-roadmaps]] [raw/newsletters/the-neuron-2026-11-26-claude-for-mayor-amodei-says-no.md]
+
+## December 2026: open biological triage
+
+Google DeepMind released [[cellgemma]], an open model that represents cells as ordered gene-expression sequences and predicts which genes may change under a drug perturbation. The reported model is built on Gemma 4 E4B, fits on a single workstation GPU, and was used with University of Pennsylvania researchers to nominate drug combinations for resistant thyroid-cancer cell lines. The evidence remains preclinical and the source calls for external replication; a model that prioritizes experiments is not a validated treatment. [[ai-for-science]] [[ai-healthcare]] [raw/newsletters/the-neuron-2026-12-02-how-google-turned-cells-into-sentences.md]
+
+This release extends DeepMind's pattern of turning biological structure into a predictive substrate while leaving the physical experiment as the ground truth. It also makes open, modest-hardware scientific models part of the [[local-llms]] and [[ai-benchmarking]] conversation.
 
 ## Links
 

@@ -1,7 +1,7 @@
 ---
 title: AI Healthcare
 created: 2026-06-21
-updated: 2026-10-26
+updated: 2026-12-07
 type: concept
 tags: [ai, llm, research]
 sources: [raw/newsletters/the-neuron-2026-08-20-moderna-s-cancer-treatment-started-with-ai.md, raw/newsletters/ainews-2026-08-20-ainews-death-of-params-z-ai-ceo-jie-tang-on-glm-5-3-and-the-new-post-t.md, raw/newsletters/the-neuron-2026-06-19-your-doctor-may-ask-chatgpt-next.md, raw/newsletters/ainews-2026-06-19-ainews-glm-gpt-glm-5-2-passes-vibe-check-z-ai-forecasts-open-fable-by.md, raw/newsletters/latent-space-2026-06-18-the-professor-of-outputmaxxing-anjney-midha-amp.md, raw/newsletters/data-science-weekly-2026-06-11-data-science-weekly-issue-655.md, raw/newsletters/the-neuron-2026-09-08-ai-drug-reversed-aging-markers.md]
@@ -39,6 +39,12 @@ This is not evidence of a general anti-aging therapy. Proteomic clocks can impro
 [[mai-dxo]] illustrates a more demanding medical-AI evaluation than static question answering. Microsoft reports that a panel of virtual clinicians chose what information to gather next, challenged candidate diagnoses, and accounted for test cost. Its SDBench evaluation used 304 difficult NEJM cases and typical ER cases, but the reported comparison used a simulation and physicians working alone. [raw/newsletters/the-neuron-2026-10-23-microsoft-ai-scored-83-where-doctors-got-36.md]
 
 The reported headline—83% versus 36% on hard NEJM cases—should therefore be read as a workflow result with meaningful caveats. GPT-5 alone reportedly scored 78.9%, and the decisive next step is the planned study against standard care with real patients. [[ai-benchmarking]] [[agentic-systems]]
+
+## December 2026: offline health models and preclinical triage
+
+[[medgemma-2]] extends the health-model thread toward offline, developer-controlled deployment. Google reports that its smaller E4B version can run on phones, tablets, and laptops, retrieve authorized records, cite medical guidance, compute clinical scores in a controlled setup, and flag missing information. The model is explicitly not a medical device, and the source reports no proof yet that apps built on it improve patient outcomes. [[ai-health-data-interfaces]] [[local-llms]] [raw/newsletters/the-neuron-2026-12-04-is-your-phone-ready-for-med-ai.md]
+
+[[cellgemma]] is adjacent but not clinical: it predicts cell responses to drug perturbations so researchers can prioritize experiments, with evidence limited to cell lines and a preprint. Together these releases reinforce the boundary between research triage or clinical decision support and autonomous care. Validation across patients, languages, care settings, update cycles, and clinician oversight remains the hard part. [[ai-for-science]] [[ai-benchmarking]] [raw/newsletters/the-neuron-2026-12-02-how-google-turned-cells-into-sentences.md]
 
 ## Links
 

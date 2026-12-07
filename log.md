@@ -235,6 +235,14 @@
 - Updated `entities/openai.md`, `entities/nvidia.md`, `entities/google-deepmind.md`, `entities/anthropic.md`, `concepts/ai-in-education.md`, `concepts/formal-verification-for-ai.md`, `concepts/ai-benchmarking.md`, `concepts/frontier-lab-governance.md`, `concepts/agent-reliability-and-operations.md`, `concepts/reliable-data-pipelines.md`, and `index.md`.
 - Existing raw newsletter captures were restored unchanged; only the 8 new captures and refreshed manifest were retained.
 
+## [2026-12-07] ingest | Weekly newsletter batch
+
+- Fetched 17 Gmail newsletter items; 9 were new raw newsletter sources dated 2026-11-30 through 2026-12-06. `raw/newsletters/manifest.json` was refreshed.
+- New raw sources: `raw/newsletters/data-elixir-2026-12-01-data-elixir-issue-599.md`, `raw/newsletters/data-science-weekly-2026-12-04-data-science-weekly-issue-680.md`, `raw/newsletters/the-neuron-2026-11-30-your-ai-s-side-gig-treatments-for-rare-diseases.md`, `raw/newsletters/the-neuron-2026-12-01-anthropic-and-openai-want-ai-speed-limits.md`, `raw/newsletters/the-neuron-2026-12-02-how-google-turned-cells-into-sentences.md`, `raw/newsletters/the-neuron-2026-12-03-8-tech-giants-want-new-encryption.md`, `raw/newsletters/the-neuron-2026-12-04-is-your-phone-ready-for-med-ai.md`, `raw/newsletters/the-neuron-2026-12-05-are-you-the-person-who-shows-everyone-what-ai-can-actually-do.md`, and `raw/newsletters/the-neuron-2026-12-06-what-100m-buys-nonprofits-beyond-ai-tools.md`.
+- Created `entities/cellgemma.md`, `entities/medgemma-2.md`, and `queries/weekly-briefing-2026-12-07.md`.
+- Updated `entities/anthropic.md`, `entities/google-deepmind.md`, `entities/nvidia.md`, `entities/openai.md`, `concepts/ai-benchmarking.md`, `concepts/ai-for-science.md`, `concepts/ai-health-data-interfaces.md`, `concepts/ai-healthcare.md`, `concepts/formal-verification-for-ai.md`, `concepts/forward-deployed-engineering.md`, `concepts/frontier-lab-governance.md`, `concepts/reliable-data-pipelines.md`, and `index.md`.
+- Existing raw newsletter captures were restored unchanged; only the 9 new captures and refreshed manifest were retained.
+
 ## [2026-11-30] lint | 0 issues found
 
 - `/home/janet/.hermes/venvs/ai-wiki/bin/python scripts/lint_wiki.py`: `OK: 157 wiki pages, 372 raw newsletter sources`.

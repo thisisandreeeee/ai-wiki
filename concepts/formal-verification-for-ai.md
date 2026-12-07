@@ -1,7 +1,7 @@
 ---
 title: Formal Verification for AI
 created: 2026-11-16
-updated: 2026-11-30
+updated: 2026-12-07
 type: concept
 tags: [ai, research, tooling, trend]
 sources: [raw/newsletters/the-neuron-2026-11-09-would-you-trust-ai-math.md, raw/newsletters/the-neuron-2026-11-10-anthropic-released-claude-fable-5-2.md, raw/newsletters/the-neuron-2026-11-11-will-claude-join-your-meeting.md, raw/newsletters/the-neuron-2026-11-12-dna-isn-t-one-recipe-says-google-s-new-ai.md]
@@ -42,6 +42,12 @@ For security code, statement review must include the properties omitted by the s
 OpenAI's November preprint claims the matrix-multiplication exponent is exactly 9/4: an upper-bound construction reaches 2.25 while a new lower bound says no formal arithmetic circuit can do better. The practical consequence is not an immediate chatbot speedup; the newsletter says the result concerns enormous matrices and has not yet received named expert review. Lean files reportedly check only the division-free case, so the machine-checked artifact is narrower than the headline claim. [[openai]] [[ai-benchmarking]] [raw/newsletters/the-neuron-2026-11-27-openai-claims-matrix-math-s-exact-limit.md]
 
 This sharpens the translation boundary already present here: a proof assistant can validate a formal derivation, but readers still need to check the exact theorem, assumptions, covered cases, and whether the result has any practical engineering implication.
+
+## December 2026: proof checking still needs a human statement check
+
+The Neuron reported an Anthropic claim that Claude reused techniques from OpenAI's public math corpus to help produce a Lean-checked result on a decades-old problem. The result was not peer reviewed, and the newsletter notes a prior contrary claim by mathematician Per Enflo. A separate human reviewer accepted an agent's Lean proof for an Erdős problem but caught that its formula merely restated the quantity it was meant to explain. These cases make the boundary concrete: Lean can validate a formal derivation while humans still need to verify that the theorem, assumptions, and conclusion match the intended question. [[ai-for-science]] [[ai-benchmarking]] [raw/newsletters/the-neuron-2026-12-03-8-tech-giants-want-new-encryption.md][raw/newsletters/the-neuron-2026-11-30-your-ai-s-side-gig-treatments-for-rare-diseases.md]
+
+The practical pattern is a two-stage review: mechanically check the artifact, then independently inspect the statement, novelty, attribution, and relevance. [[third-party-ai-evaluation]]
 
 ## Links
 
