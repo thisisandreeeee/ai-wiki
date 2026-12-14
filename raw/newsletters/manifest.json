@@ -9,13 +9,13 @@
     "chars": 16636
   },
   {
-    "id": "1a21c9074f077d61",
+    "id": "1a264ab2de2d8140",
     "newsletter": "the-neuron",
-    "subject": "😺 OpenAI claims matrix math's exact limit",
-    "date": "Fri, 27 Nov 2026 10:32:35 +0000 (UTC)",
+    "subject": "😺 Three AI medical wins you missed",
+    "date": "Fri, 11 Dec 2026 10:34:08 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-27-openai-claims-matrix-math-s-exact-limit.md",
-    "chars": 20047
+    "path": "raw/newsletters/the-neuron-2026-12-11-three-ai-medical-wins-you-missed.md",
+    "chars": 20398
   },
   {
     "id": "1a23e61019ff9502",
@@ -27,13 +27,13 @@
     "chars": 12599
   },
   {
-    "id": "1a208081b3cf801a",
+    "id": "1a2501d66c67c9fa",
     "newsletter": "the-neuron",
-    "subject": "😺 Will OpenAI's rivals sign its AI limits?",
-    "date": "Mon, 23 Nov 2026 10:51:18 +0000 (UTC)",
+    "subject": "😺 How Google's AI could check your work",
+    "date": "Mon, 07 Dec 2026 10:47:09 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-23-will-openai-s-rivals-sign-its-ai-limits.md",
-    "chars": 20064
+    "path": "raw/newsletters/the-neuron-2026-12-07-how-google-s-ai-could-check-your-work.md",
+    "chars": 17708
   },
   {
     "id": "1a22c0668698fbe2",
@@ -54,13 +54,13 @@
     "chars": 1262
   },
   {
-    "id": "1a221b623257291f",
+    "id": "1a269cf6a1f114c9",
     "newsletter": "the-neuron",
-    "subject": "What could you hand off to AI this week?",
-    "date": "Sat, 28 Nov 2026 10:31:22 +0000 (UTC)",
+    "subject": "Build an internal support desk with AI",
+    "date": "Sat, 12 Dec 2026 10:31:26 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-28-what-could-you-hand-off-to-ai-this-week.md",
-    "chars": 1602
+    "path": "raw/newsletters/the-neuron-2026-12-12-build-an-internal-support-desk-with-ai.md",
+    "chars": 1462
   },
   {
     "id": "1a24cda7753bc36e",
@@ -72,13 +72,13 @@
     "chars": 18944
   },
   {
-    "id": "1a228cda8996efdb",
+    "id": "1a270ad8828ac7eb",
     "newsletter": "the-neuron",
-    "subject": "😸 Schools are hiding Google’s AI search answers",
-    "date": "Sun, 29 Nov 2026 19:34:43 +0000 (UTC)",
+    "subject": "😺 Open-weight models took 62% of AI traffic",
+    "date": "Sun, 13 Dec 2026 18:31:30 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-29-schools-are-hiding-google-s-ai-search-answers.md",
-    "chars": 15323
+    "path": "raw/newsletters/the-neuron-2026-12-13-open-weight-models-took-62-of-ai-traffic.md",
+    "chars": 20324
   },
   {
     "id": "1a23b761c4073725",
@@ -90,22 +90,22 @@
     "chars": 17866
   },
   {
-    "id": "1a2176b25379feec",
+    "id": "1a25f693d6893035",
     "newsletter": "the-neuron",
-    "subject": "😺 Claude for mayor? Amodei says no.",
-    "date": "Thu, 26 Nov 2026 10:33:44 +0000 (UTC)",
+    "subject": "😺 ChatGPT can now end your chat",
+    "date": "Thu, 10 Dec 2026 10:04:21 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-26-claude-for-mayor-amodei-says-no.md",
-    "chars": 17778
+    "path": "raw/newsletters/the-neuron-2026-12-10-chatgpt-can-now-end-your-chat.md",
+    "chars": 19316
   },
   {
-    "id": "1a21a1c8b0396726",
+    "id": "1a2622dc2be3e7fe",
     "newsletter": "data-science-weekly",
-    "subject": "Data Science Weekly - Issue 679",
-    "date": "Thu, 26 Nov 2026 23:06:26 +0000",
+    "subject": "Data Science Weekly - Issue 681",
+    "date": "Thu, 10 Dec 2026 22:57:54 +0000",
     "from": "Data Science Weekly Newsletter <datascienceweekly@substack.com>",
-    "path": "raw/newsletters/data-science-weekly-2026-11-26-data-science-weekly-issue-679.md",
-    "chars": 14746
+    "path": "raw/newsletters/data-science-weekly-2026-12-10-data-science-weekly-issue-681.md",
+    "chars": 15903
   },
   {
     "id": "1a230f22a7f9a337",
@@ -126,13 +126,22 @@
     "chars": 15167
   },
   {
-    "id": "1a20d2e0cc6cc035",
+    "id": "1a254fe49527f50a",
     "newsletter": "the-neuron",
-    "subject": "😺 Nvidia’s board said no. Then yes.",
-    "date": "Tue, 24 Nov 2026 10:50:03 +0000 (UTC)",
+    "subject": "😺 Leaving your AI could get easier",
+    "date": "Tue, 08 Dec 2026 09:31:19 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-24-nvidia-s-board-said-no-then-yes.md",
-    "chars": 19956
+    "path": "raw/newsletters/the-neuron-2026-12-08-leaving-your-ai-could-get-easier.md",
+    "chars": 15986
+  },
+  {
+    "id": "1a257962745a3dcd",
+    "newsletter": "data-elixir",
+    "subject": "Data Elixir - Issue 600",
+    "date": "Tue, 08 Dec 2026 21:36:26 +0000 (UTC)",
+    "from": "\"lon@dataelixir.com\" <lon@dataelixir.com>",
+    "path": "raw/newsletters/data-elixir-2026-12-08-data-elixir-issue-600.md",
+    "chars": 14623
   },
   {
     "id": "1a2364f75f8bf414",
@@ -144,12 +153,12 @@
     "chars": 19474
   },
   {
-    "id": "1a2120bf986de8d5",
+    "id": "1a25a5d0bad5c094",
     "newsletter": "the-neuron",
-    "subject": "😺 Google's easy exam still trips top AI",
-    "date": "Wed, 25 Nov 2026 09:31:43 +0000 (UTC)",
+    "subject": "😺 Claude gets a code-breaking ban",
+    "date": "Wed, 09 Dec 2026 10:32:25 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-25-google-s-easy-exam-still-trips-top-ai.md",
-    "chars": 18350
+    "path": "raw/newsletters/the-neuron-2026-12-09-claude-gets-a-code-breaking-ban.md",
+    "chars": 18365
   }
 ]

@@ -1,7 +1,7 @@
 ---
 title: AI Benchmarking
 created: 2026-07-30
-updated: 2026-12-07
+updated: 2026-12-14
 type: concept
 tags: [ai, research, model]
 sources: [raw/newsletters/ainews-2026-07-25-ainews-claude-opus-5-fable-level-performance-at-opus-price-half-fable.md, raw/newsletters/ainews-2026-07-29-ainews-ai-is-eating-finance-aie-nyc-now-open.md, raw/newsletters/ainews-2026-07-24-ainews-black-forest-labs-flux-3-multimodal-flow-models-that-beat-seeda.md, raw/newsletters/ainews-2026-09-02-ainews-claude-fable-mythos-5-1-new-sota-model-75-cache-price-cut-but-7.md, raw/newsletters/ainews-2026-09-03-ainews-muse-spark-1-3-matches-gpt-5-6-sol-confirming-meta-superintelli.md, raw/newsletters/the-neuron-2026-09-03-new-google-meta-and-maybe-openai-models.md, raw/newsletters/ainews-2026-09-04-ainews-gpt-6-astra-openai-s-biggest-llm-launch-of-all-time.md, raw/newsletters/ainews-2026-09-01-ainews-fal-s-h3-max-live-breaks-the-infinite-videogen-barrier.md, raw/newsletters/the-neuron-2026-09-07-openai-s-data-vs-its-chief-scientist-s-fear.md, raw/newsletters/the-neuron-2026-09-09-openai-s-1m-math-breakthrough-sparked-a-fight-with-anthropic.md, raw/newsletters/the-neuron-2026-09-11-openai-advances-another-millennium-problem.md, raw/newsletters/ainews-2026-09-16-ainews-jev-a-system-one-model-that-only-decides-classifies-routes-scor.md, raw/newsletters/ainews-2026-09-17-ainews-reality-checks-on-ai-news-yegge-shuts-down-gas-town-databricks.md, raw/newsletters/latent-space-2026-09-15-can-skills-learned-in-games-transfer-to-real-world-work.md, raw/newsletters/the-neuron-2026-09-18-ai-agents-just-out-mathed-us.md]
@@ -9,6 +9,12 @@ confidence: medium
 ---
 
 # AI Benchmarking
+
+## December 2026: evaluate judgment and the whole job
+
+Mercor's sponsored CoworkerBench tests agents on 100 workday-long tasks across 60 occupations in a simulated organization. The reported agents passed 93% of technical checks but only 61% of discretion-and-fairness checks, so the result is a lead rather than a portable ranking. It reinforces that workplace evaluation must include judgment, policy compliance, and social context—not only technical task completion. [[agentic-knowledge-work]] [[third-party-ai-evaluation]] [raw/newsletters/data-elixir-2026-12-08-data-elixir-issue-600.md]
+
+Vercel's year-end report supplies an economic benchmark: agents made 4.2 times as many model calls and cost 3.3 times as much per hour as chat apps in the analyzed traffic, while open-weight models handled 62% of tokens but about 31% of estimated spend. These are provider-reported gateway figures; the durable metric remains cost per verified outcome after retries, tools, and human review. [[model-routing]] [[closed-vs-open-frontier-models]] [raw/newsletters/the-neuron-2026-12-13-open-weight-models-took-62-of-ai-traffic.md]
 
 **AI benchmarking** is the measurement of model and agent capability across static tasks, dynamic environments, cost curves, and real-world workflows.
 

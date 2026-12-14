@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog. Every wiki page is listed under its type with a one-line summary.  
-> Last updated: 2026-12-07 | Total pages: 160
+> Last updated: 2026-12-14 | Total pages: 161
 
 ## Entities
 
@@ -174,3 +174,4 @@
 - [[weekly-briefing-2026-11-23]] — Weekly synthesis of GPT-6.2 model portfolios, compositional agent security, remote compute controls, Anthropic's IPO, data judgment, and compact agent memory.
 - [[weekly-briefing-2026-11-30]] — Weekly synthesis of shared frontier capability limits, proof verification boundaries, NVIDIA leadership and export controls, consistency benchmarks, coding-agent completion, school search controls, and causal-analysis safeguards.
 - [[weekly-briefing-2026-12-07]] — Weekly synthesis of frontier pacing proposals, proof-verification boundaries, open scientific models, offline health AI, nonprofit engineering, long-horizon evals, and post-quantum security.
+- [[weekly-briefing-2026-12-14]] — Weekly synthesis of formal verification at scale, medical-AI triage, portable agent context, open-weight economics, graded safety controls, and internal support-desk workflows.

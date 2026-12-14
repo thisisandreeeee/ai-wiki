@@ -1,7 +1,7 @@
 ---
 title: Meta
 created: 2026-07-30
-updated: 2026-09-28
+updated: 2026-12-14
 type: entity
 tags: [ai, company, policy, model]
 sources: [raw/newsletters/the-neuron-2026-07-30-zuckerberg-split-with-his-own-ai-chief.md, raw/newsletters/ainews-2026-07-29-ainews-fearing-rsi-openai-anthropic-gdm-meta-thinky-cosign-letter-to-p.md, raw/newsletters/ainews-2026-08-06-ainews-jeff-sanjay-oriol-and-quoc-depart-deepmind-demis-to-chair-koray.md, raw/newsletters/ainews-2026-08-07-ainews-amd-buys-taalas.md, raw/newsletters/ainews-2026-08-11-ainews-muse-glimmer-and-spark-open-weights-return-personal-superintell.md, raw/newsletters/the-neuron-2026-08-11-zuckerberg-s-superintelligence-bargain.md, raw/newsletters/ainews-2026-09-03-ainews-muse-spark-1-3-matches-gpt-5-6-sol-confirming-meta-superintelli.md, raw/newsletters/the-neuron-2026-09-03-new-google-meta-and-maybe-openai-models.md]
@@ -9,6 +9,10 @@ confidence: medium
 ---
 
 # Meta
+
+## December 2026: biological sensing joins the open-model strategy
+
+Meta's Universal Brain model was reported as trained on about 113,100 hours across five brain-scan types. In offline tests it detected 75% of seizures at one false alarm per hour, compared with 60% for a comparison model; the result used recorded EEG rather than live bedside monitoring. That makes it a research and triage signal, not a clinical device, and extends Meta's model portfolio into health research alongside its open-weight and personal-agent bets. [[ai-healthcare]] [[ai-benchmarking]] [raw/newsletters/the-neuron-2026-12-11-three-ai-medical-wins-you-missed.md]
 
 **Meta** appears in this batch as the clearest large-lab counterweight to OpenAI/Anthropic-style frontier pacing proposals.
 

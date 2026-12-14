@@ -1,13 +1,17 @@
 ---
 title: Formal Verification for AI
 created: 2026-11-16
-updated: 2026-12-07
+updated: 2026-12-14
 type: concept
 tags: [ai, research, tooling, trend]
 sources: [raw/newsletters/the-neuron-2026-11-09-would-you-trust-ai-math.md, raw/newsletters/the-neuron-2026-11-10-anthropic-released-claude-fable-5-2.md, raw/newsletters/the-neuron-2026-11-11-will-claude-join-your-meeting.md, raw/newsletters/the-neuron-2026-11-12-dna-isn-t-one-recipe-says-google-s-new-ai.md]
 confidence: medium
 ---
 # Formal Verification for AI
+
+## December 2026: scale makes statement review more important
+
+Google DeepMind's [[google-deepmind|Formal Papers]] project reportedly translated 27,939 math and computer-science papers into Lean across 42 Apache-2.0 repositories. Lean flagged 1,109 translated key results as refuted, but the source emphasizes that a flag can reflect an omitted assumption or translation mistake rather than a flaw in the original paper. The durable pattern is the same two-stage review: mechanically check the formal artifact, then verify that the formal statement faithfully represents the source. [[ai-benchmarking]] [[ai-for-science]] [raw/newsletters/the-neuron-2026-12-07-how-google-s-ai-could-check-your-work.md]
 
 **Formal verification for AI** uses a proof assistant or mechanically checked specification to test whether a claimed result follows from an explicitly written statement. It supplies a stronger receipt than a fluent explanation, but it does not by itself prove that the statement captures the intended real-world question.
 

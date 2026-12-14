@@ -1,7 +1,7 @@
 ---
 title: Model Routing
 created: 2026-07-30
-updated: 2026-10-05
+updated: 2026-12-14
 type: concept
 tags: [ai, llm, tooling, trend]
 sources: [raw/newsletters/ainews-2026-08-17-ainews-stripe-buys-openrouter-for-7b.md, raw/newsletters/latent-space-2026-08-18-frontier-model-cost-and-open-weights-popularity-is-driving-demand-for.md, raw/newsletters/the-neuron-2026-08-21-claude-allegedly-speedran-a-31k-loss.md, raw/newsletters/ainews-2026-07-21-ainews-not-much-happened-today.md, raw/newsletters/the-neuron-2026-07-23-google-split-gemini-in-three.md, raw/newsletters/ainews-2026-07-29-ainews-ai-is-eating-finance-aie-nyc-now-open.md, raw/newsletters/ainews-2026-08-07-ainews-amd-buys-taalas.md, raw/newsletters/latent-space-2026-08-03-the-inference-engineering-masterclass-philip-kiely-ali-taha-baseten.md, raw/newsletters/latent-space-2026-08-04-unpacking-chatgpt-work-the-agent-for-a-billion-users.md, raw/newsletters/ainews-2026-08-01-ainews-not-much-happened-today.md, raw/newsletters/ainews-2026-08-13-ainews-spacexai-grok-4-6-and-grok-bot.md, raw/newsletters/the-neuron-2026-08-13-elon-releases-grok-4-6-says-grok-4-7-is-weeks-away.md, raw/newsletters/ainews-2026-08-14-ainews-gemini-3-7-flash-brings-gdm-back-to-the-forefront.md, raw/newsletters/the-neuron-2026-08-14-why-gemini-3-7-flash-just-got-half-price.md, raw/newsletters/ainews-2026-09-02-ainews-claude-fable-mythos-5-1-new-sota-model-75-cache-price-cut-but-7.md, raw/newsletters/ainews-2026-09-03-ainews-muse-spark-1-3-matches-gpt-5-6-sol-confirming-meta-superintelli.md, raw/newsletters/the-neuron-2026-09-03-new-google-meta-and-maybe-openai-models.md, raw/newsletters/ainews-2026-09-04-ainews-gpt-6-astra-openai-s-biggest-llm-launch-of-all-time.md, raw/newsletters/latent-space-2026-09-05-openclaw-power-macbook-simplicity-five-days-with-grok-bot.md, raw/newsletters/ainews-2026-09-12-ainews-deepseek-v4-1-flash-763b-p8b-d16b-novel-causal-encoder-decoder.md, raw/newsletters/the-neuron-2026-09-10-anthropic-researcher-sounds-the-alarm.md]
@@ -9,6 +9,10 @@ confidence: medium
 ---
 
 # Model Routing
+
+## December 2026: route by workload and portability
+
+Vercel's production traffic suggests a hybrid stack: cheaper models handle repeatable steps, while stronger models cover harder decisions, and the route changes as successors arrive. DoorDash, Zapier, and Airbnb are cited as examples of smaller or open-weight models handling classification and support work at lower cost. Agents made 4.2 times as many model calls as chat apps in the analyzed traffic, so routing should optimize the verified job—not just the token price—and preserve policies, examples, and regression cases when providers change. [[local-llms]] [[ai-benchmarking]] [raw/newsletters/the-neuron-2026-12-13-open-weight-models-took-62-of-ai-traffic.md]
 
 **Model routing** is choosing among models, effort levels, providers, and harness modes based on task, cost, latency, safety, and context constraints.
 

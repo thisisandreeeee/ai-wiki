@@ -1,7 +1,7 @@
 ---
 title: AI Healthcare
 created: 2026-06-21
-updated: 2026-12-07
+updated: 2026-12-14
 type: concept
 tags: [ai, llm, research]
 sources: [raw/newsletters/the-neuron-2026-08-20-moderna-s-cancer-treatment-started-with-ai.md, raw/newsletters/ainews-2026-08-20-ainews-death-of-params-z-ai-ceo-jie-tang-on-glm-5-3-and-the-new-post-t.md, raw/newsletters/the-neuron-2026-06-19-your-doctor-may-ask-chatgpt-next.md, raw/newsletters/ainews-2026-06-19-ainews-glm-gpt-glm-5-2-passes-vibe-check-z-ai-forecasts-open-fable-by.md, raw/newsletters/latent-space-2026-06-18-the-professor-of-outputmaxxing-anjney-midha-amp.md, raw/newsletters/data-science-weekly-2026-06-11-data-science-weekly-issue-655.md, raw/newsletters/the-neuron-2026-09-08-ai-drug-reversed-aging-markers.md]
@@ -9,6 +9,10 @@ confidence: high
 ---
 
 # AI Healthcare
+
+## December 2026: AI narrows the medical search space
+
+Three reported releases illustrate AI as a research or triage layer rather than an autonomous clinician: Meta's brain-signal model detected 75% of seizures at one false alarm per hour in offline tests; AlphaFold Kinome ranked likely kinase regulators among more than 150 million predictions; and Dana-Farber's pan-cancer model grouped more than 16,000 patients into genetic "neighborhoods." All three still require live, laboratory, or clinical validation. [[ai-for-science]] [[ai-benchmarking]] [raw/newsletters/the-neuron-2026-12-11-three-ai-medical-wins-you-missed.md]
 
 **AI healthcare** in this corpus moved from general promise to specific workflows: triage-like consumer advice, rare-disease diagnosis support, medical imaging, and health-aligned model training.
 

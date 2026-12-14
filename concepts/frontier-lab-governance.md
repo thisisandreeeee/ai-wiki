@@ -1,7 +1,7 @@
 ---
 title: Frontier Lab Governance
 created: 2026-07-30
-updated: 2026-12-07
+updated: 2026-12-14
 type: concept
 tags: [ai, policy, trend]
 sources: [raw/newsletters/the-neuron-2026-08-17-anthropic-s-ceo-accused-of-wanting-to-rule-ai.md, raw/newsletters/the-neuron-2026-08-23-sam-altman-dear-peasants-isn-t-a-good-ai-pitch.md, raw/newsletters/ainews-2026-07-29-ainews-fearing-rsi-openai-anthropic-gdm-meta-thinky-cosign-letter-to-p.md, raw/newsletters/the-neuron-2026-07-30-zuckerberg-split-with-his-own-ai-chief.md, raw/newsletters/the-neuron-2026-09-07-openai-s-data-vs-its-chief-scientist-s-fear.md, raw/newsletters/the-neuron-2026-09-10-anthropic-researcher-sounds-the-alarm.md, raw/newsletters/the-neuron-2026-09-13-openai-asked-congress-if-ai-can-slow-down.md, raw/newsletters/ainews-2026-09-15-ainews-aef-1-standard-emerges-for-third-party-evaluators-as-xai-openai.md, raw/newsletters/latent-space-2026-09-16-underwriting-superintelligence-backing-agents-you-can-sue-rune-kvist-a.md, raw/newsletters/the-neuron-2026-09-14-congress-asked-if-slowing-down-is-legal.md]
@@ -9,6 +9,12 @@ confidence: medium
 ---
 
 # Frontier Lab Governance
+
+## December 2026: capability controls move from model release to infrastructure
+
+Microsoft's proposal for pre-release government testing, cloud-provider identity checks, and restrictions on private access to the riskiest capabilities puts enforcement outside the lab. Anthropic's narrower ban on using Claude to discover new ways to break widely used encryption shows the opposite approach: provider policy with acknowledged false-positive and evasion limits. The eight-company post-quantum push adds a defense track, but neither voluntary policy nor industry coordination is a substitute for accountable, testable oversight. [[ai-cybersecurity]] [[frontier-model-access-controls]] [raw/newsletters/the-neuron-2026-12-09-claude-gets-a-code-breaking-ban.md]
+
+OpenAI's ChatGPT intervention ladder—warning, ending a chat, pausing an account for 24 hours, then permanent deactivation for severe violations—illustrates product-level enforcement. Its reported outcomes lack enough public sample and appeals detail to establish effectiveness, so future safety reporting should disclose false positives, appeals, and real-world outcomes rather than message-volume changes alone. [[agent-reliability-and-operations]] [[ai-control-roadmaps]] [raw/newsletters/the-neuron-2026-12-10-chatgpt-can-now-end-your-chat.md]
 
 **Frontier lab governance** covers the internal and external mechanisms used to steer labs building the most capable AI systems: employee petitions, release gates, safety policies, government coordination, and public positioning.
 

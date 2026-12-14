@@ -1,7 +1,7 @@
 ---
 title: NVIDIA
 created: 2026-06-23
-updated: 2026-12-07
+updated: 2026-12-14
 type: entity
 tags: [ai, company, model, tooling]
 sources: [raw/newsletters/the-neuron-2026-08-18-why-openai-needed-nvidia-to-co-sign.md, raw/newsletters/ainews-2026-08-21-ainews-poolside-gets-12b-reverse-execuhire-to-nvidia-founders-stay-for.md, raw/newsletters/ainews-2026-06-02-ainews-nvidia-cosmos-3-nemotron-3-ultra-and-rtx-spark.md, raw/newsletters/the-neuron-2026-06-02-nvidia-agents-in-your-laptop.md, raw/newsletters/ainews-2026-06-05-ainews-not-much-happened-today.md, raw/newsletters/the-neuron-2026-07-28-nvidia-s-open-ai-counterpunch.md, raw/newsletters/ainews-2026-07-29-ainews-fearing-rsi-openai-anthropic-gdm-meta-thinky-cosign-letter-to-p.md, raw/newsletters/the-neuron-2026-09-06-openai-linked-agents-hijacked-a-german-wiki.md]
@@ -9,6 +9,10 @@ confidence: high
 ---
 
 # NVIDIA
+
+## December 2026: hardware suppliers enter context portability
+
+NVIDIA joined OpenAI, Microsoft, and Notion in a letter proposing portable knowledge bases, reusable skills and instructions, and agent-produced documents. The proposal leaves personal memories, conversation history, and provider internals out of scope, and has no milestones yet. For NVIDIA, this extends the platform role from chips and model distribution into the interoperability layer that can influence where agent workloads run. [[agent-experience]] [[closed-vs-open-frontier-models]] [raw/newsletters/the-neuron-2026-12-08-leaving-your-ai-could-get-easier.md]
 
 **NVIDIA** appears as both the hardware layer for AI agents and an open-model publisher for physical AI and local/edge development.
 

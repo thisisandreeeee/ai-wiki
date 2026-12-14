@@ -248,3 +248,11 @@
 - `/home/janet/.hermes/venvs/ai-wiki/bin/python scripts/lint_wiki.py`: `OK: 157 wiki pages, 372 raw newsletter sources`.
 - `/home/janet/.hermes/venvs/ai-wiki/bin/python -m py_compile scripts/*.py`: passed with no output.
 
+## [2026-12-14] synthesize | Weekly newsletter batch
+
+- Fetched 18 Gmail newsletter items; 9 were new raw newsletter sources dated 2026-12-07 through 2026-12-13. Preserved previously ingested raw newsletter captures unchanged and retained the refreshed manifest.
+- Created `queries/weekly-briefing-2026-12-14.md`.
+- Updated entity pages for Anthropic, Google DeepMind, Meta, NVIDIA, and OpenAI.
+- Updated concept/comparison pages for agent experience, agent reliability and operations, agentic knowledge work, AI benchmarking, AI healthcare, formal verification for AI, frontier lab governance, the LLM application interface, local LLMs, model routing, reliable data pipelines, and closed vs open frontier models.
+- Sources include The Neuron, Data Elixir, and Data Science Weekly captures from the 2026-12-07 through 2026-12-13 window.
+

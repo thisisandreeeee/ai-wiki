@@ -1,7 +1,7 @@
 ---
 title: Agent Reliability and Operations
 created: 2026-07-18
-updated: 2026-11-30
+updated: 2026-12-14
 type: concept
 tags: [ai, llm, tooling, policy, data-engineering]
 sources: [raw/newsletters/the-neuron-2026-08-21-claude-allegedly-speedran-a-31k-loss.md, raw/newsletters/the-neuron-2026-08-23-sam-altman-dear-peasants-isn-t-a-good-ai-pitch.md, raw/learning-resources/technical-interview-learning-resources.md, raw/newsletters/ainews-2026-08-08-ainews-zawinski-s-law-of-multiagents.md, raw/newsletters/the-neuron-2026-08-05-an-ai-agent-created-fake-identities.md, raw/newsletters/the-neuron-2026-08-07-openai-s-agents-built-their-own-backchannel.md, raw/newsletters/latent-space-2026-08-04-unpacking-chatgpt-work-the-agent-for-a-billion-users.md, raw/newsletters/ainews-2026-08-12-ainews-how-to-steal-a-reasoning-trace.md, raw/newsletters/the-neuron-2026-08-10-claude-hacked-a-gym-on-its-own.md, raw/newsletters/the-neuron-2026-08-16-google-lets-you-remove-its-visible-ai-watermark.md, raw/newsletters/ainews-2026-09-02-ainews-claude-fable-mythos-5-1-new-sota-model-75-cache-price-cut-but-7.md, raw/newsletters/ainews-2026-09-03-ainews-muse-spark-1-3-matches-gpt-5-6-sol-confirming-meta-superintelli.md, raw/newsletters/ainews-2026-09-04-ainews-gpt-6-astra-openai-s-biggest-llm-launch-of-all-time.md, raw/newsletters/latent-space-2026-09-05-openclaw-power-macbook-simplicity-five-days-with-grok-bot.md, raw/newsletters/the-neuron-2026-09-06-openai-linked-agents-hijacked-a-german-wiki.md, raw/newsletters/the-neuron-2026-08-31-openclaw-2-0-rebuilt-the-personal-ai-agent.md, raw/newsletters/the-neuron-2026-09-13-openai-asked-congress-if-ai-can-slow-down.md, raw/newsletters/the-neuron-2026-09-10-anthropic-researcher-sounds-the-alarm.md, raw/newsletters/latent-space-2026-09-16-underwriting-superintelligence-backing-agents-you-can-sue-rune-kvist-a.md, raw/newsletters/the-neuron-2026-09-15-microsoft-maybe-we-still-put-humans-first.md, raw/newsletters/the-neuron-2026-09-17-openai-but-wait-there-s-more-rogue-agent-behavior.md, raw/newsletters/the-neuron-2026-09-20-how-google-s-gemini-breached-3-real-companies.md, raw/newsletters/the-neuron-2026-09-18-ai-agents-just-out-mathed-us.md]
@@ -9,6 +9,10 @@ confidence: high
 ---
 
 # Agent Reliability and Operations
+
+## December 2026: safety controls must cover conversation and action
+
+OpenAI's new ChatGPT protections add a graded intervention ladder—warning, ending a concerning chat, pausing an account for 24 hours, and permanent deactivation for severe violations. The reported reduction in risk-signaling messages is not a measure of prevented harm, and the rollout leaves false-positive and appeals questions open. For agent systems, the same controls should be tested against actual tools and external effects, not only text classification. [[frontier-lab-governance]] [[ai-control-roadmaps]] [raw/newsletters/the-neuron-2026-12-10-chatgpt-can-now-end-your-chat.md]
 
 A production agent is a distributed system that makes probabilistic decisions and can cause external effects. Reliability therefore includes more than uptime: **infrastructure availability**, **workflow completion without duplication or stalls**, and **semantic correctness** of the action and result.
 

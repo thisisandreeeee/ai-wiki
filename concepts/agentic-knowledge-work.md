@@ -1,7 +1,7 @@
 ---
 title: Agentic Knowledge Work
 created: 2026-07-30
-updated: 2026-11-16
+updated: 2026-12-14
 type: concept
 tags: [ai, llm, tooling, trend]
 sources: [raw/newsletters/latent-space-2026-07-28-codex-from-0-to-10m-users-building-chatgpt-work-akshay-nathan-openai.md, raw/newsletters/the-neuron-2026-07-28-nvidia-s-open-ai-counterpunch.md, raw/newsletters/ainews-2026-07-29-ainews-ai-is-eating-finance-aie-nyc-now-open.md]
@@ -9,6 +9,12 @@ confidence: medium
 ---
 
 # Agentic Knowledge Work
+
+## December 2026: internal tools need a build-and-triage loop
+
+The Neuron Academy's support-desk exercise uses AI twice: first to build an internal ticketing app, then to triage incoming tickets inside it. The useful workflow includes deciding the intended behavior, checking generated code, testing a ticket, and revising when the classification is wrong. It is a compact example of [[software-factories]] applied to ordinary operations, where [[agent-reliability-and-operations]] matters more than a polished demo. [raw/newsletters/the-neuron-2026-12-12-build-an-internal-support-desk-with-ai.md]
+
+The portability letter adds a second requirement for knowledge work: preserve reusable instructions, shared references, and produced documents outside any one provider, while treating conversation history and hidden memories as non-portable until proven otherwise. [[agent-experience]] [[llm-application-interface]] [raw/newsletters/the-neuron-2026-12-08-leaving-your-ai-could-get-easier.md]
 
 **Agentic knowledge work** is the use of persistent agents to produce documents, spreadsheets, sites, analyses, plans, and business artifacts across tools rather than only write code.
 
