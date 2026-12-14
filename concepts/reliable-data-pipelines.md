@@ -1,7 +1,7 @@
 ---
 title: Reliable Data Pipelines
 created: 2026-06-21
-updated: 2026-12-07
+updated: 2026-12-14
 type: concept
 tags: [data-engineering, data-science, tooling]
 sources: [raw/newsletters/data-elixir-2026-06-16-data-elixir-issue-577.md, raw/newsletters/data-science-weekly-2026-06-11-data-science-weekly-issue-655.md, raw/newsletters/data-science-weekly-2026-06-18-data-science-weekly-issue-656.md]
@@ -9,6 +9,12 @@ confidence: high
 ---
 
 # Reliable Data Pipelines
+
+## December 2026: agents need data context and reproducible checks
+
+Data Elixir's analytics-agent case reports that feeding an agent historical SQL query logs more than doubled accuracy and improved speed, outperforming 60–100 hours of hand-built context. That is a useful lead, not an independent benchmark; the pipeline lesson is to preserve query history, definitions, and known answers as inspectable context. The same issue recommends explicit data validation and highlights database page structure as a safer foundation than rewriting large CSVs for every update. [[semantic-layer-for-ai]] [[agent-reliability-and-operations]] [raw/newsletters/data-elixir-2026-12-08-data-elixir-issue-600.md]
+
+Data Science Weekly adds two evaluation patterns: repeated cross-validation splits can buy more precision than common practice expects, and an analytics agent should expose its assumptions and self-correction loop. These are methods to test, not blanket rules; preserve the data-generating assumptions and compare against meaningful baselines. [[ai-benchmarking]] [[agent-memory]] [raw/newsletters/data-science-weekly-2026-12-10-data-science-weekly-issue-681.md]
 
 **Reliable data pipelines** were the data-engineering counterweight to the model-heavy AI news cycle. The corpus emphasized boring, layered, inspectable systems over exotic tooling.
 

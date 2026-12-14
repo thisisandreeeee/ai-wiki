@@ -1,7 +1,7 @@
 ---
 title: Google DeepMind
 created: 2026-06-21
-updated: 2026-12-07
+updated: 2026-12-14
 type: entity
 tags: [ai, company, research, policy]
 sources: [raw/newsletters/the-neuron-2026-06-21-how-deepmind-would-stop-rogue-agents.md, raw/newsletters/ainews-2026-06-11-ainews-open-models-model-labs-vs-agent-labs-and-what-s-untrainable-sar.md, raw/newsletters/latent-space-2026-06-18-the-professor-of-outputmaxxing-anjney-midha-amp.md, raw/newsletters/the-neuron-2026-06-25-chatgpt-s-secret-advantage.md, raw/newsletters/ainews-2026-06-26-ainews-openai-reports-median-internal-codex-output-tokens-grew-56x-in.md, raw/newsletters/the-neuron-2026-06-26-ai-is-making-your-next-apple-device-cost-more.md, raw/newsletters/the-neuron-2026-06-28-openai-vs-washington-over-gpt-5-6.md, raw/newsletters/ainews-2026-08-06-ainews-jeff-sanjay-oriol-and-quoc-depart-deepmind-demis-to-chair-koray.md, raw/newsletters/ainews-2026-08-14-ainews-gemini-3-7-flash-brings-gdm-back-to-the-forefront.md, raw/newsletters/the-neuron-2026-09-13-openai-asked-congress-if-ai-can-slow-down.md, raw/newsletters/the-neuron-2026-09-08-ai-drug-reversed-aging-markers.md]
@@ -9,6 +9,12 @@ confidence: high
 ---
 
 # Google DeepMind
+
+## December 2026: checkable science at scale
+
+Google DeepMind's Formal Papers project reportedly translated 27,939 math and computer-science papers into Lean across 42 open repositories. It listed 1,109 translated results as refuted, but the source stresses that omitted assumptions and translation mistakes can produce such flags. The project is therefore a large triage and formalization corpus, not evidence that 1,109 original papers were disproved. [[formal-verification-for-ai]] [[ai-benchmarking]] [raw/newsletters/the-neuron-2026-12-07-how-google-s-ai-could-check-your-work.md]
+
+The same week's medical coverage reports AlphaFold Kinome producing more than 150 million predictions of kinase–protein relationships. The model narrows experimental search, while live-cell evidence remains limited and most predictions still need laboratory confirmation. [[ai-for-science]] [[ai-healthcare]] [raw/newsletters/the-neuron-2026-12-11-three-ai-medical-wins-you-missed.md]
 
 **Google DeepMind** appeared in the corpus as both a safety roadmap author and a research lab whose unpublished work is increasingly viewed as strategically consequential.
 

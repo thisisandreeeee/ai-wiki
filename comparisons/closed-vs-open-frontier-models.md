@@ -1,7 +1,7 @@
 ---
 title: Closed vs Open Frontier Models
 created: 2026-06-21
-updated: 2026-08-10
+updated: 2026-12-14
 type: comparison
 tags: [ai, llm, model, policy, comparison]
 sources: [raw/newsletters/the-neuron-2026-06-14-us-gov-shuts-down-claude-fable.md, raw/newsletters/the-neuron-2026-06-18-washington-wants-ai-equity.md, raw/newsletters/ainews-2026-06-19-ainews-glm-gpt-glm-5-2-passes-vibe-check-z-ai-forecasts-open-fable-by.md, raw/newsletters/data-elixir-2026-06-16-data-elixir-issue-577.md, raw/newsletters/latent-space-2026-06-24-why-the-frontier-ecosystem-must-be-open-matei-zaharia-and-reynold-xin.md, raw/newsletters/ainews-2026-06-30-ahmad-osman-on-why-local-ai-is-catching-up.md, raw/newsletters/ainews-2026-06-27-ainews-openai-gpt-5-6-sol-terra-luna-restricted-to-trusted-partners.md, raw/newsletters/the-neuron-2026-07-01-fable-5-is-back-baby.md, raw/newsletters/ainews-2026-07-16-ainews-thinky-s-inkling-975b-a41b-multimodal-new-best-american-apache.md, raw/newsletters/ainews-2026-07-17-ainews-kimi-k3-2-8t-a50b-the-largest-open-model-ever-released-opus-4-8.md, raw/newsletters/the-neuron-2026-07-17-kimi-k3-just-shrank-openai-s-moat.md, raw/newsletters/the-neuron-2026-07-28-nvidia-s-open-ai-counterpunch.md, raw/newsletters/the-neuron-2026-07-30-zuckerberg-split-with-his-own-ai-chief.md, raw/newsletters/ainews-2026-07-31-ainews-gpt-5-6-price-cut-by-20-80-cost-of-gpt-5-4-intelligence-dropped.md, raw/newsletters/ainews-2026-08-01-ainews-not-much-happened-today.md, raw/newsletters/ainews-2026-08-04-ainews-qwen-3-8-max-2-4t-and-27b-new-open-weights-models-for-coding-an.md, raw/newsletters/ainews-2026-08-07-ainews-amd-buys-taalas.md, raw/newsletters/ainews-2026-08-08-ainews-zawinski-s-law-of-multiagents.md, raw/newsletters/the-neuron-2026-08-09-why-voters-are-turning-on-ai-data-centers.md]
@@ -9,6 +9,10 @@ confidence: high
 ---
 
 # Closed vs Open Frontier Models
+
+## December 2026 synthesis: open weights pressure the serving layer
+
+Vercel's gateway report says open-weight models handled 62% of tokens but roughly 31% of estimated spend in November 2026. That is evidence of production adoption in one gateway, not a market-wide share. Closed labs still captured about 60% of spending and most new-team starts, while open-weight models supplied price leverage, portability, and provider choice. The comparison now turns on routing, serving, context, and verification as much as on weights or API access. [[model-routing]] [[local-llms]] [raw/newsletters/the-neuron-2026-12-13-open-weight-models-took-62-of-ai-traffic.md]
 
 ## Executive read
 

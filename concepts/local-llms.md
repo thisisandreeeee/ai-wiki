@@ -1,7 +1,7 @@
 ---
 title: Local LLMs
 created: 2026-06-21
-updated: 2026-09-14
+updated: 2026-12-14
 type: concept
 tags: [ai, llm, tooling, model]
 sources: [raw/newsletters/data-elixir-2026-06-16-data-elixir-issue-577.md, raw/newsletters/data-science-weekly-2026-06-18-data-science-weekly-issue-656.md, raw/newsletters/ainews-2026-06-19-ainews-glm-gpt-glm-5-2-passes-vibe-check-z-ai-forecasts-open-fable-by.md, raw/newsletters/ainews-2026-06-11-ainews-open-models-model-labs-vs-agent-labs-and-what-s-untrainable-sar.md, raw/newsletters/ainews-2026-06-30-ahmad-osman-on-why-local-ai-is-catching-up.md, raw/newsletters/ainews-2026-06-30-ainews-not-much-happened-today.md, raw/newsletters/ainews-2026-07-02-ainews-not-much-happened-today.md, raw/newsletters/ainews-2026-07-17-ainews-kimi-k3-2-8t-a50b-the-largest-open-model-ever-released-opus-4-8.md, raw/newsletters/ainews-2026-07-29-ainews-fearing-rsi-openai-anthropic-gdm-meta-thinky-cosign-letter-to-p.md, raw/newsletters/ainews-2026-07-29-ainews-ai-is-eating-finance-aie-nyc-now-open.md, raw/newsletters/ainews-2026-08-01-ainews-not-much-happened-today.md, raw/newsletters/ainews-2026-08-04-ainews-qwen-3-8-max-2-4t-and-27b-new-open-weights-models-for-coding-an.md, raw/newsletters/ainews-2026-08-05-ainews-megakernels-are-so-dead-and-so-back.md, raw/newsletters/ainews-2026-08-08-ainews-zawinski-s-law-of-multiagents.md, raw/newsletters/latent-space-2026-08-03-the-inference-engineering-masterclass-philip-kiely-ali-taha-baseten.md, raw/newsletters/ainews-2026-08-11-ainews-muse-glimmer-and-spark-open-weights-return-personal-superintell.md, raw/newsletters/ainews-2026-08-13-ainews-spacexai-grok-4-6-and-grok-bot.md, raw/newsletters/the-neuron-2026-08-14-why-gemini-3-7-flash-just-got-half-price.md, raw/newsletters/the-neuron-2026-08-16-google-lets-you-remove-its-visible-ai-watermark.md, raw/newsletters/ainews-2026-09-01-ainews-fal-s-h3-max-live-breaks-the-infinite-videogen-barrier.md, raw/newsletters/ainews-2026-09-03-ainews-muse-spark-1-3-matches-gpt-5-6-sol-confirming-meta-superintelli.md, raw/newsletters/ainews-2026-09-04-ainews-gpt-6-astra-openai-s-biggest-llm-launch-of-all-time.md, raw/newsletters/data-science-weekly-2026-09-03-data-science-weekly-issue-667.md, raw/newsletters/ainews-2026-09-12-ainews-deepseek-v4-1-flash-763b-p8b-d16b-novel-causal-encoder-decoder.md, raw/newsletters/the-neuron-2026-09-10-anthropic-researcher-sounds-the-alarm.md]
@@ -9,6 +9,10 @@ confidence: high
 ---
 
 # Local LLMs
+
+## December 2026: open-weight adoption is a routing and economics signal
+
+Vercel reported open-weight models rising from 7% of gateway tokens in December 2025 to 62% in November 2026, while accounting for about 31% of estimated spend. Z.ai and Moonshot reportedly reached 25% of gateway spending combined, but the same report says model successors quickly displace older models. Local/open deployment is therefore a portability and bargaining layer, not a promise that every downloadable model is cheap or durable. [[model-routing]] [[closed-vs-open-frontier-models]] [raw/newsletters/the-neuron-2026-12-13-open-weight-models-took-62-of-ai-traffic.md]
 
 **Local LLMs** are models run on user-controlled hardware or local-first runtimes rather than exclusively through frontier APIs.
 

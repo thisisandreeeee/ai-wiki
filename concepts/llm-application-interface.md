@@ -1,7 +1,7 @@
 ---
 title: LLM Application Interface
 created: 2026-07-18
-updated: 2026-07-18
+updated: 2026-12-14
 type: concept
 tags: [ai, llm, tooling, data-engineering]
 sources: [raw/learning-resources/technical-interview-learning-resources.md]
@@ -9,6 +9,10 @@ confidence: high
 ---
 
 # LLM Application Interface
+
+## December 2026: portable context needs explicit boundaries
+
+A portability proposal from OpenAI, Microsoft, NVIDIA, and Notion distinguishes transferable artifacts—knowledge bases, reusable skills and instructions, and agent-created documents—from provider-held conversation history, personal memories, and model internals. This makes context a data contract rather than a hidden feature: define ownership, export format, versioning, and permissions, and keep high-value preferences in user-controlled documents. [[agent-experience]] [[local-llms]] [raw/newsletters/the-neuron-2026-12-08-leaving-your-ai-could-get-easier.md]
 
 An LLM application is not “a model with memory.” It is software that constructs context, requests a probabilistic completion, validates the result, and decides whether to take another action. Important application state belongs in explicit data structures, not only in prose history.
 

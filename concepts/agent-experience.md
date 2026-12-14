@@ -1,7 +1,7 @@
 ---
 title: Agent Experience
 created: 2026-07-13
-updated: 2026-10-26
+updated: 2026-12-14
 type: concept
 tags: [ai, tooling, trend]
 sources: [raw/newsletters/latent-space-2026-07-08-why-ai-infrastructure-must-evolve-for-agent-experience-akshat-bubna-mo.md, raw/newsletters/ainews-2026-07-10-ainews-openai-launches-gpt-5-6-sol-terra-luna-codex-becomes-chatgpt-su.md, raw/newsletters/ainews-2026-07-11-ainews-not-much-happened-today.md, raw/newsletters/the-neuron-2026-09-01-runway-solaris-treats-software-like-video.md, raw/newsletters/latent-space-2026-09-05-openclaw-power-macbook-simplicity-five-days-with-grok-bot.md, raw/newsletters/the-neuron-2026-08-31-openclaw-2-0-rebuilt-the-personal-ai-agent.md, raw/newsletters/ainews-2026-09-04-ainews-gpt-6-astra-openai-s-biggest-llm-launch-of-all-time.md, raw/newsletters/ainews-2026-09-02-ainews-claude-fable-mythos-5-1-new-sota-model-75-cache-price-cut-but-7.md]
@@ -9,6 +9,10 @@ confidence: high
 ---
 
 # Agent Experience
+
+## December 2026: portability is part of the user experience
+
+A joint letter from OpenAI, Microsoft, NVIDIA, and Notion proposed moving shared knowledge bases, reusable skills and instructions, and agent-created documents between agents. It explicitly leaves conversation history, personal memories, and provider internals out of scope, and sets no deadlines. The practical AX requirement is to show what is portable, what stays behind, and how a user can keep important instructions in an owned document rather than relying on hidden memory. [[llm-application-interface]] [[agentic-knowledge-work]] [raw/newsletters/the-neuron-2026-12-08-leaving-your-ai-could-get-easier.md]
 
 **Agent experience** is the design of infrastructure, tools, APIs, observability, and guardrails so AI agents can operate software systems effectively, not just so humans can use them comfortably.
 

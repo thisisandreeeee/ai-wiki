@@ -1,7 +1,7 @@
 ---
 title: Anthropic
 created: 2026-06-23
-updated: 2026-12-07
+updated: 2026-12-14
 type: entity
 tags: [ai, company, llm, tooling, policy]
 sources: [raw/newsletters/the-neuron-2026-06-05-can-ai-improve-itself.md, raw/newsletters/ainews-2026-06-05-ainews-not-much-happened-today.md, raw/newsletters/ainews-2026-05-29-ainews-anthropic-raises-965b-series-h-releases-opus-4-8-and-dynamic-wo.md, raw/newsletters/the-neuron-2026-05-29-what-changed-inside-claude-opus-4-8.md, raw/newsletters/ainews-2026-06-10-ainews-anthropic-claude-fable-5-mythos-but-safe-with-controversial-ter.md, raw/newsletters/ainews-2026-06-24-ainews-claude-tag-multiplayer-proactive-persistent-agents-in-slack.md, raw/newsletters/ainews-2026-07-01-ainews-sonnet-5-today-and-fable-5-tomorrow.md, raw/newsletters/the-neuron-2026-07-01-fable-5-is-back-baby.md, raw/newsletters/the-neuron-2026-07-07-anthropic-found-claude-s-hidden-workspace.md, raw/newsletters/ainews-2026-07-07-ainews-the-field-guide-to-fable.md, raw/newsletters/ainews-2026-07-08-ainews-lilian-weng-summarizes-35-papers-on-harness-engineering-for-rsi.md, raw/newsletters/the-neuron-2026-07-08-one-rogue-agent-could-hijack-enterprise-chatbots.md, raw/newsletters/ainews-2026-09-02-ainews-claude-fable-mythos-5-1-new-sota-model-75-cache-price-cut-but-7.md, raw/newsletters/the-neuron-2026-09-02-fable-5-1-is-here-what-changed.md, raw/newsletters/ainews-2026-09-04-ainews-gpt-6-astra-openai-s-biggest-llm-launch-of-all-time.md, raw/newsletters/the-neuron-2026-09-10-anthropic-researcher-sounds-the-alarm.md, raw/newsletters/the-neuron-2026-09-13-openai-asked-congress-if-ai-can-slow-down.md, raw/newsletters/ainews-2026-09-17-ainews-reality-checks-on-ai-news-yegge-shuts-down-gas-town-databricks.md, raw/newsletters/the-neuron-2026-09-17-openai-but-wait-there-s-more-rogue-agent-behavior.md, raw/newsletters/latent-space-2026-09-16-underwriting-superintelligence-backing-agents-you-can-sue-rune-kvist-a.md]
@@ -9,6 +9,10 @@ confidence: high
 ---
 
 # Anthropic
+
+## December 2026: cyber boundaries become explicit policy
+
+Anthropic prohibited using Claude to discover new or improved ways to break widely used encryption, including newer post-quantum schemes, while allowing study of published work, implementation, and bug fixing. The company acknowledges false positives and evasion limits, and the rule does not cover rival downloadable models or government attackers. Anthropic's participation in the broader post-quantum upgrade push therefore combines provider restraint with infrastructure migration rather than treating a model rule as a complete defense. [[ai-cybersecurity]] [[frontier-lab-governance]] [raw/newsletters/the-neuron-2026-12-09-claude-gets-a-code-breaking-ban.md]
 
 **Anthropic** is the corpus’s clearest example of a frontier lab turning model capability into a developer-agent platform, then into a governance flashpoint.
 
