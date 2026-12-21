@@ -256,3 +256,15 @@
 - Updated concept/comparison pages for agent experience, agent reliability and operations, agentic knowledge work, AI benchmarking, AI healthcare, formal verification for AI, frontier lab governance, the LLM application interface, local LLMs, model routing, reliable data pipelines, and closed vs open frontier models.
 - Sources include The Neuron, Data Elixir, and Data Science Weekly captures from the 2026-12-07 through 2026-12-13 window.
 
+## [2026-12-21] ingest | Weekly newsletter batch
+
+- Fetched 17 Gmail newsletter items; 8 were new raw newsletter sources dated 2026-12-14 through 2026-12-20. Preserved existing raw newsletter captures unchanged and retained the refreshed manifest.
+- New raw sources: `raw/newsletters/data-elixir-2026-12-15-data-elixir-issue-601.md`, `raw/newsletters/data-science-weekly-2026-12-17-data-science-weekly-issue-682.md`, `raw/newsletters/the-neuron-2026-12-14-claude-s-top-ask-is-safer-ai.md`, `raw/newsletters/the-neuron-2026-12-15-openai-launches-skydive-for-mac-control.md`, `raw/newsletters/the-neuron-2026-12-16-anthropic-now-runs-eight-ai-agents-per-employee.md`, `raw/newsletters/the-neuron-2026-12-17-google-s-titanium-just-handed-security-teams-100-bugs.md`, `raw/newsletters/the-neuron-2026-12-18-anthropic-s-100m-science-experiment.md`, and `raw/newsletters/the-neuron-2026-12-20-chatgpt-live-can-now-watch-and-respond.md`.
+- Created `entities/gemini-titanium.md` and `queries/weekly-briefing-2026-12-21.md`.
+- Updated `entities/anthropic.md`, `entities/google-deepmind.md`, `entities/inkling.md`, `entities/openai.md`, `concepts/ai-for-science.md`, `concepts/ai-cybersecurity.md`, `concepts/ai-benchmarking.md`, `concepts/agentic-knowledge-work.md`, and `index.md`.
+
+## [2026-12-21] lint | 0 issues found
+
+- `/home/janet/.hermes/venvs/ai-wiki/bin/python scripts/lint_wiki.py`: `OK: 163 wiki pages, 398 raw newsletter sources`.
+- `/home/janet/.hermes/venvs/ai-wiki/bin/python -m py_compile scripts/*.py`: passed with no output.
+

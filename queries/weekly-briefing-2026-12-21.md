@@ -39,11 +39,11 @@ confidence: medium
 
 ## Sources
 
-- [[raw/newsletters/the-neuron-2026-12-14-claude-s-top-ask-is-safer-ai.md]]
-- [[raw/newsletters/the-neuron-2026-12-15-openai-launches-skydive-for-mac-control.md]]
-- [[raw/newsletters/the-neuron-2026-12-16-anthropic-now-runs-eight-ai-agents-per-employee.md]]
-- [[raw/newsletters/the-neuron-2026-12-17-google-s-titanium-just-handed-security-teams-100-bugs.md]]
-- [[raw/newsletters/the-neuron-2026-12-18-anthropic-s-100m-science-experiment.md]]
-- [[raw/newsletters/the-neuron-2026-12-20-chatgpt-live-can-now-watch-and-respond.md]]
-- [[raw/newsletters/data-elixir-2026-12-15-data-elixir-issue-601.md]]
-- [[raw/newsletters/data-science-weekly-2026-12-17-data-science-weekly-issue-682.md]]
+- `raw/newsletters/the-neuron-2026-12-14-claude-s-top-ask-is-safer-ai.md`
+- `raw/newsletters/the-neuron-2026-12-15-openai-launches-skydive-for-mac-control.md`
+- `raw/newsletters/the-neuron-2026-12-16-anthropic-now-runs-eight-ai-agents-per-employee.md`
+- `raw/newsletters/the-neuron-2026-12-17-google-s-titanium-just-handed-security-teams-100-bugs.md`
+- `raw/newsletters/the-neuron-2026-12-18-anthropic-s-100m-science-experiment.md`
+- `raw/newsletters/the-neuron-2026-12-20-chatgpt-live-can-now-watch-and-respond.md`
+- `raw/newsletters/data-elixir-2026-12-15-data-elixir-issue-601.md`
+- `raw/newsletters/data-science-weekly-2026-12-17-data-science-weekly-issue-682.md`
