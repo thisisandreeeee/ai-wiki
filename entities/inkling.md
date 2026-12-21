@@ -1,7 +1,7 @@
 ---
 title: Inkling
 created: 2026-07-20
-updated: 2026-07-20
+updated: 2026-12-21
 type: entity
 tags: [ai, llm, model]
 sources: [raw/newsletters/ainews-2026-07-16-ainews-thinky-s-inkling-975b-a41b-multimodal-new-best-american-apache.md, raw/newsletters/the-neuron-2026-07-16-chatgpt-may-get-a-body.md, raw/newsletters/the-neuron-2026-07-17-kimi-k3-just-shrank-openai-s-moat.md]
@@ -29,6 +29,10 @@ That matters for [[closed-vs-open-frontier-models]]: open weights are not just e
 - AINews discussion notes skepticism because Inkling did not clearly outperform competing open models such as [[glm-5-2]] in the cited leaderboard context. [raw/newsletters/ainews-2026-07-17-ainews-kimi-k3-2-8t-a50b-the-largest-open-model-ever-released-opus-4-8.md:174-180]
 - Parameter scale complicates comparisons: a near-1T total-parameter model may be operationally harder to adopt than smaller open-weight systems even if it is technically strong.
 - Its durable impact will depend on licensing, serving recipes, fine-tuning workflow, and whether Tinker makes customization materially easier than standard open-model tooling.
+
+## December 2026: interactive multitasking
+
+Thinking Machines' Inkling Interaction extends the customization-first model into a live collaboration surface: it can follow audio and video while completing background tasks, such as building a chart, 3D model, and webpage while the user continues explaining the goal. The product direction connects Inkling to [[agent-experience]] and [[agentic-knowledge-work]], where responsiveness and human steering matter alongside model quality. The reported playground was limited to adults in the United States. [raw/newsletters/the-neuron-2026-12-20-chatgpt-live-can-now-watch-and-respond.md][raw/newsletters/the-neuron-2026-12-18-anthropic-s-100m-science-experiment.md]
 
 ## Links
 

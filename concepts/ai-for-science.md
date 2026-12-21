@@ -1,7 +1,7 @@
 ---
 title: AI for Science
 created: 2026-09-28
-updated: 2026-12-07
+updated: 2026-12-21
 type: concept
 tags: [ai, machine-learning, data-science, research, tooling, trend]
 sources: [raw/newsletters/latent-space-2026-09-22-an-oscar-two-asteroids-and-the-algorithm-in-your-sklearn-john-platt-on.md, raw/newsletters/newsletter-2026-09-24-foundries-vs-navigators-lowering-the-cost-of-science.md, raw/newsletters/the-neuron-2026-09-24-what-950-claude-agents-found.md, raw/newsletters/latent-space-2026-09-23-bio-security-is-an-ai-arms-race-eric-nguyen-ceo-radical-numerics.md]
@@ -60,6 +60,10 @@ Data Science Weekly's virtual-cell item offers a complementary framing: instead 
 [[cellgemma]] is a concrete example of a model helping choose which biological experiments to run first. Google DeepMind represents cells through ordered gene-expression tokens, conditions the model on drug context, and reports gene-level changes rather than only a binary response. The source describes a single-GPU, open release and a thyroid-cancer cell-line collaboration, but the evidence is preclinical and still needs outside replication. [[google-deepmind]] [[ai-benchmarking]] [raw/newsletters/the-neuron-2026-12-02-how-google-turned-cells-into-sentences.md]
 
 The week's formal-math stories point to the same bottleneck from another direction: agents can expand the search space or produce Lean-checked artifacts, but human experts still need to verify the statement, novelty, and physical or mathematical meaning. The useful unit is a reproducible, independently checked result—not a large count of generated candidates. [[formal-verification-for-ai]] [[third-party-ai-evaluation]] [raw/newsletters/the-neuron-2026-12-03-8-tech-giants-want-new-encryption.md][raw/newsletters/the-neuron-2026-11-30-your-ai-s-side-gig-treatments-for-rare-diseases.md]
+
+## December 2026: conjectures need laboratories
+
+Anthropic's Claude agents generated 2.3 million biological research leads over two months, narrowed them to 270 conjectures, and reported preliminary laboratory evidence for four. The proposed $100M program shifts the bottleneck from hypothesis generation to independent experimental capacity: scientists need equipment, funding, time, and freedom to publish negative results. The durable criterion is reproducible discovery by independent researchers, not the volume of AI-generated ideas. [[anthropic]] [[self-driving-labs]] [raw/newsletters/the-neuron-2026-12-18-anthropic-s-100m-science-experiment.md]
 
 ## Links
 

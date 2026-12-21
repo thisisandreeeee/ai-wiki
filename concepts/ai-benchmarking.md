@@ -1,7 +1,7 @@
 ---
 title: AI Benchmarking
 created: 2026-07-30
-updated: 2026-12-14
+updated: 2026-12-21
 type: concept
 tags: [ai, research, model]
 sources: [raw/newsletters/ainews-2026-07-25-ainews-claude-opus-5-fable-level-performance-at-opus-price-half-fable.md, raw/newsletters/ainews-2026-07-29-ainews-ai-is-eating-finance-aie-nyc-now-open.md, raw/newsletters/ainews-2026-07-24-ainews-black-forest-labs-flux-3-multimodal-flow-models-that-beat-seeda.md, raw/newsletters/ainews-2026-09-02-ainews-claude-fable-mythos-5-1-new-sota-model-75-cache-price-cut-but-7.md, raw/newsletters/ainews-2026-09-03-ainews-muse-spark-1-3-matches-gpt-5-6-sol-confirming-meta-superintelli.md, raw/newsletters/the-neuron-2026-09-03-new-google-meta-and-maybe-openai-models.md, raw/newsletters/ainews-2026-09-04-ainews-gpt-6-astra-openai-s-biggest-llm-launch-of-all-time.md, raw/newsletters/ainews-2026-09-01-ainews-fal-s-h3-max-live-breaks-the-infinite-videogen-barrier.md, raw/newsletters/the-neuron-2026-09-07-openai-s-data-vs-its-chief-scientist-s-fear.md, raw/newsletters/the-neuron-2026-09-09-openai-s-1m-math-breakthrough-sparked-a-fight-with-anthropic.md, raw/newsletters/the-neuron-2026-09-11-openai-advances-another-millennium-problem.md, raw/newsletters/ainews-2026-09-16-ainews-jev-a-system-one-model-that-only-decides-classifies-routes-scor.md, raw/newsletters/ainews-2026-09-17-ainews-reality-checks-on-ai-news-yegge-shuts-down-gas-town-databricks.md, raw/newsletters/latent-space-2026-09-15-can-skills-learned-in-games-transfer-to-real-world-work.md, raw/newsletters/the-neuron-2026-09-18-ai-agents-just-out-mathed-us.md]
@@ -119,6 +119,12 @@ The batch also reports a DesignVerse study in which agents reused approved compo
 Mercor's sponsored OpenWorldEngineer leaderboard is reported to test agents on 26 long-horizon software, machine-learning, and scientific-computing tasks with hidden tests. The newsletter says results vary sharply and does not provide enough method for a portable ranking, so this is a lead rather than independent evidence. The durable design principle is still useful: measure project completion and hidden acceptance criteria, then disclose the model, harness, retries, cost, and human intervention. [[coding-agent-evaluation]] [[third-party-ai-evaluation]] [raw/newsletters/data-elixir-2026-12-01-data-elixir-issue-599.md]
 
 The new scientific models suggest another benchmark boundary. CellGemma needs held-out perturbations and external replication, while MedGemma 2 needs clinical safety, coverage, uncertainty, and clinician-handoff tests. A model that is small enough to run locally is easier to inspect and deploy, but local execution does not substitute for outcome validation. [[ai-for-science]] [[ai-healthcare]] [raw/newsletters/the-neuron-2026-12-02-how-google-turned-cells-into-sentences.md][raw/newsletters/the-neuron-2026-12-04-is-your-phone-ready-for-med-ai.md]
+
+## December 2026: benchmark judgment and cyber work
+
+Mercor's sponsored CoworkerBench tests 100 workday-long tasks across 60 occupations in a simulated organization. Data Elixir reports GPT-6.3 Astra as the new leader at 71.3%, but the newsletter supplies no independent replay details. The benchmark is useful because it tests discretion and workplace context, not because the lead is a portable ranking. [[agentic-knowledge-work]] [[third-party-ai-evaluation]] [raw/newsletters/data-elixir-2026-12-15-data-elixir-issue-601.md]
+
+Google's Titanium coverage adds a cyber-specific comparison—63.5% on ExploitBench PLUS versus 40.4% for GPT-6.2 Astra and 36.5% for Claude Mythos 5.2—while also reporting real vulnerability discovery. These figures should be separated from verified severity, responsible disclosure, and fixed outcomes. [[ai-cybersecurity]] [raw/newsletters/the-neuron-2026-12-17-google-s-titanium-just-handed-security-teams-100-bugs.md]
 
 ## Links
 

@@ -1,7 +1,7 @@
 ---
 title: Agentic Knowledge Work
 created: 2026-07-30
-updated: 2026-12-14
+updated: 2026-12-21
 type: concept
 tags: [ai, llm, tooling, trend]
 sources: [raw/newsletters/latent-space-2026-07-28-codex-from-0-to-10m-users-building-chatgpt-work-akshay-nathan-openai.md, raw/newsletters/the-neuron-2026-07-28-nvidia-s-open-ai-counterpunch.md, raw/newsletters/ainews-2026-07-29-ainews-ai-is-eating-finance-aie-nyc-now-open.md]
@@ -45,6 +45,12 @@ A multiplayer-work deep dive proposes four prerequisites for useful AI teammates
 OpenAI's Astra/Sol release, Google's Gemini Tasks, and Microsoft's specialized MAI models illustrate a planner-worker portfolio: a stronger model handles difficult reasoning while cheaper or narrower systems execute routine work. The useful competition metric is end-to-end task success after tool selection, retries, permissions, and human correction—not model quality in isolation. [[openai]] [[model-routing]] [[ai-benchmarking]] [raw/newsletters/the-neuron-2026-11-18-openai-unveils-gpt-6-2-astra-and-sol.md]
 
 Data Science Weekly's “Data Intelligence Engineer” framing adds the human role around these systems. When agents remove the backlog, people still need to validate numbers, inspect data, and decide what quality control is justified. That is a practical form of agentic knowledge work: responsibility shifts from producing every intermediate artifact to checking evidence and making accountable decisions. [[reliable-data-pipelines]] [[agent-reliability-and-operations]] [raw/newsletters/data-science-weekly-2026-11-19-data-science-weekly-issue-678.md]
+
+## December 2026: delegation outpaces review
+
+Anthropic's internal platform reportedly ran about 43,000 agents simultaneously for 5,300 employees, with 100-agent teams reaching a target score around 10 times faster than 10-agent teams in one experiment. The same report describes 61,000 permission requests in a day and more agent output than an engineer could read in a week. The implication for knowledge work is clear: agent count is a poor productivity metric unless organizations also measure verified outcomes, review load, permission hygiene, and human takeover. [[anthropic]] [[agent-reliability-and-operations]] [raw/newsletters/the-neuron-2026-12-16-anthropic-now-runs-eight-ai-agents-per-employee.md]
+
+Live collaboration surfaces point in the same direction. OpenAI's Skydive and ChatGPT Live, plus Thinking Machines' Inkling Interaction, let users steer while agents watch, speak, or work on side tasks. This may reduce the friction of delegation, but faster actions increase the importance of visible state, approval gates, and checking the result before external effects. [[agent-experience]] [[browser-agents]] [raw/newsletters/the-neuron-2026-12-15-openai-launches-skydive-for-mac-control.md][raw/newsletters/the-neuron-2026-12-20-chatgpt-live-can-now-watch-and-respond.md]
 
 ## Links
 
