@@ -1,14 +1,5 @@
 [
   {
-    "id": "1a2409ca18ea8622",
-    "newsletter": "the-neuron",
-    "subject": "😺 Is your phone ready for med AI?",
-    "date": "Fri, 04 Dec 2026 10:32:15 +0000 (UTC)",
-    "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-12-04-is-your-phone-ready-for-med-ai.md",
-    "chars": 16636
-  },
-  {
     "id": "1a264ab2de2d8140",
     "newsletter": "the-neuron",
     "subject": "😺 Three AI medical wins you missed",
@@ -18,13 +9,13 @@
     "chars": 20398
   },
   {
-    "id": "1a23e61019ff9502",
-    "newsletter": "data-science-weekly",
-    "subject": "Data Science Weekly - Issue 680",
-    "date": "Fri, 4 Dec 2026 00:07:29 +0000",
-    "from": "Data Science Weekly Newsletter <datascienceweekly@substack.com>",
-    "path": "raw/newsletters/data-science-weekly-2026-12-04-data-science-weekly-issue-680.md",
-    "chars": 12599
+    "id": "1a2887e1317a18e1",
+    "newsletter": "the-neuron",
+    "subject": "😺 Anthropic’s $100M science experiment",
+    "date": "Fri, 18 Dec 2026 09:31:32 +0000 (UTC)",
+    "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
+    "path": "raw/newsletters/the-neuron-2026-12-18-anthropic-s-100m-science-experiment.md",
+    "chars": 18054
   },
   {
     "id": "1a2501d66c67c9fa",
@@ -36,22 +27,13 @@
     "chars": 17708
   },
   {
-    "id": "1a22c0668698fbe2",
+    "id": "1a2744b3ef4f0db8",
     "newsletter": "the-neuron",
-    "subject": "😺 Your AI’s side gig? Treatments for rare diseases.",
-    "date": "Mon, 30 Nov 2026 10:35:35 +0000 (UTC)",
+    "subject": "😺 Claude's top ask is safer AI",
+    "date": "Mon, 14 Dec 2026 11:23:02 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-11-30-your-ai-s-side-gig-treatments-for-rare-diseases.md",
-    "chars": 14706
-  },
-  {
-    "id": "1a245c1f6a3df957",
-    "newsletter": "the-neuron",
-    "subject": "Are you the person who shows everyone what AI can actually do?",
-    "date": "Sat, 05 Dec 2026 10:31:08 +0000 (UTC)",
-    "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-12-05-are-you-the-person-who-shows-everyone-what-ai-can-actually-do.md",
-    "chars": 1262
+    "path": "raw/newsletters/the-neuron-2026-12-14-claude-s-top-ask-is-safer-ai.md",
+    "chars": 16055
   },
   {
     "id": "1a269cf6a1f114c9",
@@ -63,15 +45,6 @@
     "chars": 1462
   },
   {
-    "id": "1a24cda7753bc36e",
-    "newsletter": "the-neuron",
-    "subject": "😺 What $100M buys nonprofits beyond AI tools",
-    "date": "Sun, 06 Dec 2026 19:35:10 +0000 (UTC)",
-    "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-12-06-what-100m-buys-nonprofits-beyond-ai-tools.md",
-    "chars": 18944
-  },
-  {
     "id": "1a270ad8828ac7eb",
     "newsletter": "the-neuron",
     "subject": "😺 Open-weight models took 62% of AI traffic",
@@ -81,13 +54,13 @@
     "chars": 20324
   },
   {
-    "id": "1a23b761c4073725",
+    "id": "1a294b8cb7067087",
     "newsletter": "the-neuron",
-    "subject": "😺 8 tech giants want new encryption",
-    "date": "Thu, 03 Dec 2026 10:32:04 +0000 (UTC)",
+    "subject": "😺 ChatGPT Live can now WATCH and respond",
+    "date": "Sun, 20 Dec 2026 18:31:07 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-12-03-8-tech-giants-want-new-encryption.md",
-    "chars": 17866
+    "path": "raw/newsletters/the-neuron-2026-12-20-chatgpt-live-can-now-watch-and-respond.md",
+    "chars": 15892
   },
   {
     "id": "1a25f693d6893035",
@@ -108,22 +81,22 @@
     "chars": 15903
   },
   {
-    "id": "1a230f22a7f9a337",
+    "id": "1a28391b46e18bff",
     "newsletter": "the-neuron",
-    "subject": "😺 Anthropic and OpenAI want AI speed limits",
-    "date": "Tue, 01 Dec 2026 09:31:46 +0000 (UTC)",
+    "subject": "😺 Google's Titanium just handed security teams 100+ bugs",
+    "date": "Thu, 17 Dec 2026 10:34:46 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-12-01-anthropic-and-openai-want-ai-speed-limits.md",
-    "chars": 17291
+    "path": "raw/newsletters/the-neuron-2026-12-17-google-s-titanium-just-handed-security-teams-100-bugs.md",
+    "chars": 18160
   },
   {
-    "id": "1a2335f4495b7d27",
-    "newsletter": "data-elixir",
-    "subject": "Data Elixir - Issue 599",
-    "date": "Tue, 01 Dec 2026 20:30:39 +0000 (UTC)",
-    "from": "\"lon@dataelixir.com\" <lon@dataelixir.com>",
-    "path": "raw/newsletters/data-elixir-2026-12-01-data-elixir-issue-599.md",
-    "chars": 15167
+    "id": "1a2864c7a9c5bbc9",
+    "newsletter": "data-science-weekly",
+    "subject": "Data Science Weekly - Issue 682",
+    "date": "Thu, 17 Dec 2026 23:17:48 +0000",
+    "from": "Data Science Weekly Newsletter <datascienceweekly@substack.com>",
+    "path": "raw/newsletters/data-science-weekly-2026-12-17-data-science-weekly-issue-682.md",
+    "chars": 12936
   },
   {
     "id": "1a254fe49527f50a",
@@ -144,13 +117,22 @@
     "chars": 14623
   },
   {
-    "id": "1a2364f75f8bf414",
+    "id": "1a2790ab3b6bddc4",
     "newsletter": "the-neuron",
-    "subject": "😺 How Google turned cells into sentences",
-    "date": "Wed, 02 Dec 2026 10:31:45 +0000 (UTC)",
+    "subject": "😺 OpenAI launches Skydive for Mac control",
+    "date": "Tue, 15 Dec 2026 09:31:11 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-12-02-how-google-turned-cells-into-sentences.md",
-    "chars": 19474
+    "path": "raw/newsletters/the-neuron-2026-12-15-openai-launches-skydive-for-mac-control.md",
+    "chars": 19067
+  },
+  {
+    "id": "1a27b8dee60f3529",
+    "newsletter": "data-elixir",
+    "subject": "Data Elixir - Issue 601",
+    "date": "Tue, 15 Dec 2026 21:13:47 +0000 (UTC)",
+    "from": "\"lon@dataelixir.com\" <lon@dataelixir.com>",
+    "path": "raw/newsletters/data-elixir-2026-12-15-data-elixir-issue-601.md",
+    "chars": 14525
   },
   {
     "id": "1a25a5d0bad5c094",
@@ -160,5 +142,14 @@
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
     "path": "raw/newsletters/the-neuron-2026-12-09-claude-gets-a-code-breaking-ban.md",
     "chars": 18365
+  },
+  {
+    "id": "1a27e6c9fe41eb80",
+    "newsletter": "the-neuron",
+    "subject": "Anthropic now runs eight AI agents per employee",
+    "date": "Wed, 16 Dec 2026 10:35:21 +0000 (UTC)",
+    "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
+    "path": "raw/newsletters/the-neuron-2026-12-16-anthropic-now-runs-eight-ai-agents-per-employee.md",
+    "chars": 18437
   }
 ]
