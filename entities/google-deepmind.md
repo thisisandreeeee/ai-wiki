@@ -1,7 +1,7 @@
 ---
 title: Google DeepMind
 created: 2026-06-21
-updated: 2026-12-14
+updated: 2026-12-21
 type: entity
 tags: [ai, company, research, policy]
 sources: [raw/newsletters/the-neuron-2026-06-21-how-deepmind-would-stop-rogue-agents.md, raw/newsletters/ainews-2026-06-11-ainews-open-models-model-labs-vs-agent-labs-and-what-s-untrainable-sar.md, raw/newsletters/latent-space-2026-06-18-the-professor-of-outputmaxxing-anjney-midha-amp.md, raw/newsletters/the-neuron-2026-06-25-chatgpt-s-secret-advantage.md, raw/newsletters/ainews-2026-06-26-ainews-openai-reports-median-internal-codex-output-tokens-grew-56x-in.md, raw/newsletters/the-neuron-2026-06-26-ai-is-making-your-next-apple-device-cost-more.md, raw/newsletters/the-neuron-2026-06-28-openai-vs-washington-over-gpt-5-6.md, raw/newsletters/ainews-2026-08-06-ainews-jeff-sanjay-oriol-and-quoc-depart-deepmind-demis-to-chair-koray.md, raw/newsletters/ainews-2026-08-14-ainews-gemini-3-7-flash-brings-gdm-back-to-the-forefront.md, raw/newsletters/the-neuron-2026-09-13-openai-asked-congress-if-ai-can-slow-down.md, raw/newsletters/the-neuron-2026-09-08-ai-drug-reversed-aging-markers.md]
@@ -91,6 +91,10 @@ The same batch reports that AI agents now control part of the compute used for G
 Google DeepMind released [[cellgemma]], an open model that represents cells as ordered gene-expression sequences and predicts which genes may change under a drug perturbation. The reported model is built on Gemma 4 E4B, fits on a single workstation GPU, and was used with University of Pennsylvania researchers to nominate drug combinations for resistant thyroid-cancer cell lines. The evidence remains preclinical and the source calls for external replication; a model that prioritizes experiments is not a validated treatment. [[ai-for-science]] [[ai-healthcare]] [raw/newsletters/the-neuron-2026-12-02-how-google-turned-cells-into-sentences.md]
 
 This release extends DeepMind's pattern of turning biological structure into a predictive substrate while leaving the physical experiment as the ground truth. It also makes open, modest-hardware scientific models part of the [[local-llms]] and [[ai-benchmarking]] conversation.
+
+## December 2026: restricted cyber defense
+
+Google introduced [[gemini-titanium]], a dedicated frontier cybersecurity model available through the vetted Fairwind Beacon program. Google reports a 63.5% ExploitBench PLUS score versus 40.4% for GPT-6.2 Astra and 36.5% for Claude Mythos 5.2, 140 previously unknown Chrome vulnerabilities found by its security team, and more than 100 externally reported zero-days within 48 hours. These are company-reported launch figures; responsible disclosure, severity, patch completion, and independent replay matter more than the raw count. [[ai-cybersecurity]] [[ai-benchmarking]] [raw/newsletters/the-neuron-2026-12-17-google-s-titanium-just-handed-security-teams-100-bugs.md]
 
 ## Links
 

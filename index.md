@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog. Every wiki page is listed under its type with a one-line summary.  
-> Last updated: 2026-12-14 | Total pages: 161
+> Last updated: 2026-12-21 | Total pages: 163
 
 ## Entities
 
@@ -31,6 +31,7 @@
 - [[gemini-3-7-flash]] — Google's fast, inexpensive workhorse model for coding, knowledge work, and agentic workflows.
 - [[gemini-3-8-flash]] — Google's September 2026 workhorse model for fast coding, reasoning, search-heavy work, and agents.
 - [[gemini-4-argon]] — Google's restricted October 2026 frontier model for coding, enterprise work, and cyber defense, reported with up to 1M-token output.
+- [[gemini-titanium]] — Google's restricted frontier cybersecurity model for vulnerability discovery, assessment, and repair.
 - [[github]] — Developer collaboration layer adapting to agent-generated software work and trust pressure.
 - [[glm-5-2]] — Breakout open-weight model framed as frontier-adjacent and strategically important for local/open AI.
 - [[glm-5-3]] — Z.ai successor framed as a same-footprint post-training and agent-environment scaling experiment.
@@ -175,3 +176,4 @@
 - [[weekly-briefing-2026-11-30]] — Weekly synthesis of shared frontier capability limits, proof verification boundaries, NVIDIA leadership and export controls, consistency benchmarks, coding-agent completion, school search controls, and causal-analysis safeguards.
 - [[weekly-briefing-2026-12-07]] — Weekly synthesis of frontier pacing proposals, proof-verification boundaries, open scientific models, offline health AI, nonprofit engineering, long-horizon evals, and post-quantum security.
 - [[weekly-briefing-2026-12-14]] — Weekly synthesis of formal verification at scale, medical-AI triage, portable agent context, open-weight economics, graded safety controls, and internal support-desk workflows.
+- [[weekly-briefing-2026-12-21]] — Weekly synthesis of agent-scale economics, live multimodal interfaces, AI-generated science conjectures, restricted cyber defense, and workplace judgment benchmarks.
