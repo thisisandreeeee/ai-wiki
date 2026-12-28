@@ -1,14 +1,5 @@
 [
   {
-    "id": "1a264ab2de2d8140",
-    "newsletter": "the-neuron",
-    "subject": "😺 Three AI medical wins you missed",
-    "date": "Fri, 11 Dec 2026 10:34:08 +0000 (UTC)",
-    "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-12-11-three-ai-medical-wins-you-missed.md",
-    "chars": 20398
-  },
-  {
     "id": "1a2887e1317a18e1",
     "newsletter": "the-neuron",
     "subject": "😺 Anthropic’s $100M science experiment",
@@ -18,13 +9,13 @@
     "chars": 18054
   },
   {
-    "id": "1a2501d66c67c9fa",
+    "id": "1a2ad4ebfb02e1f9",
     "newsletter": "the-neuron",
-    "subject": "😺 How Google's AI could check your work",
-    "date": "Mon, 07 Dec 2026 10:47:09 +0000 (UTC)",
+    "subject": "Merry Christmas, humans!",
+    "date": "Fri, 25 Dec 2026 13:05:12 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-12-07-how-google-s-ai-could-check-your-work.md",
-    "chars": 17708
+    "path": "raw/newsletters/the-neuron-2026-12-25-merry-christmas-humans.md",
+    "chars": 3035
   },
   {
     "id": "1a2744b3ef4f0db8",
@@ -36,22 +27,13 @@
     "chars": 16055
   },
   {
-    "id": "1a269cf6a1f114c9",
+    "id": "1a2983d86d6889ca",
     "newsletter": "the-neuron",
-    "subject": "Build an internal support desk with AI",
-    "date": "Sat, 12 Dec 2026 10:31:26 +0000 (UTC)",
+    "subject": "😺 Claude Opus will block AI pretraining research",
+    "date": "Mon, 21 Dec 2026 10:54:49 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-12-12-build-an-internal-support-desk-with-ai.md",
-    "chars": 1462
-  },
-  {
-    "id": "1a270ad8828ac7eb",
-    "newsletter": "the-neuron",
-    "subject": "😺 Open-weight models took 62% of AI traffic",
-    "date": "Sun, 13 Dec 2026 18:31:30 +0000 (UTC)",
-    "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-12-13-open-weight-models-took-62-of-ai-traffic.md",
-    "chars": 20324
+    "path": "raw/newsletters/the-neuron-2026-12-21-claude-opus-will-block-ai-pretraining-research.md",
+    "chars": 15558
   },
   {
     "id": "1a294b8cb7067087",
@@ -63,22 +45,13 @@
     "chars": 15892
   },
   {
-    "id": "1a25f693d6893035",
+    "id": "1a2b8cb7b590308e",
     "newsletter": "the-neuron",
-    "subject": "😺 ChatGPT can now end your chat",
-    "date": "Thu, 10 Dec 2026 10:04:21 +0000 (UTC)",
+    "subject": "😺 AI just got promoted to middle management",
+    "date": "Sun, 27 Dec 2026 18:37:52 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-12-10-chatgpt-can-now-end-your-chat.md",
-    "chars": 19316
-  },
-  {
-    "id": "1a2622dc2be3e7fe",
-    "newsletter": "data-science-weekly",
-    "subject": "Data Science Weekly - Issue 681",
-    "date": "Thu, 10 Dec 2026 22:57:54 +0000",
-    "from": "Data Science Weekly Newsletter <datascienceweekly@substack.com>",
-    "path": "raw/newsletters/data-science-weekly-2026-12-10-data-science-weekly-issue-681.md",
-    "chars": 15903
+    "path": "raw/newsletters/the-neuron-2026-12-27-ai-just-got-promoted-to-middle-management.md",
+    "chars": 15021
   },
   {
     "id": "1a28391b46e18bff",
@@ -99,22 +72,31 @@
     "chars": 12936
   },
   {
-    "id": "1a254fe49527f50a",
+    "id": "1a2a7b9fcbe9b34b",
     "newsletter": "the-neuron",
-    "subject": "😺 Leaving your AI could get easier",
-    "date": "Tue, 08 Dec 2026 09:31:19 +0000 (UTC)",
+    "subject": "😺 Your laptop may match Fable next year",
+    "date": "Thu, 24 Dec 2026 11:05:01 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-12-08-leaving-your-ai-could-get-easier.md",
-    "chars": 15986
+    "path": "raw/newsletters/the-neuron-2026-12-24-your-laptop-may-match-fable-next-year.md",
+    "chars": 15100
   },
   {
-    "id": "1a257962745a3dcd",
-    "newsletter": "data-elixir",
-    "subject": "Data Elixir - Issue 600",
-    "date": "Tue, 08 Dec 2026 21:36:26 +0000 (UTC)",
-    "from": "\"lon@dataelixir.com\" <lon@dataelixir.com>",
-    "path": "raw/newsletters/data-elixir-2026-12-08-data-elixir-issue-600.md",
-    "chars": 14623
+    "id": "1a2a905a754b8505",
+    "newsletter": "the-neuron",
+    "subject": "Want 50% off 3 months of Neuron Academy?",
+    "date": "Thu, 24 Dec 2026 17:07:24 +0000 (UTC)",
+    "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
+    "path": "raw/newsletters/the-neuron-2026-12-24-want-50-off-3-months-of-neuron-academy.md",
+    "chars": 1658
+  },
+  {
+    "id": "1a2aa52f51cd7a63",
+    "newsletter": "data-science-weekly",
+    "subject": "Data Science Weekly - Issue 683",
+    "date": "Thu, 24 Dec 2026 23:11:11 +0000",
+    "from": "Data Science Weekly Newsletter <datascienceweekly@substack.com>",
+    "path": "raw/newsletters/data-science-weekly-2026-12-24-data-science-weekly-issue-683.md",
+    "chars": 15018
   },
   {
     "id": "1a2790ab3b6bddc4",
@@ -135,13 +117,22 @@
     "chars": 14525
   },
   {
-    "id": "1a25a5d0bad5c094",
+    "id": "1a29d6820d4c436d",
     "newsletter": "the-neuron",
-    "subject": "😺 Claude gets a code-breaking ban",
-    "date": "Wed, 09 Dec 2026 10:32:25 +0000 (UTC)",
+    "subject": "😺 Anthropic dropped two new Claude models",
+    "date": "Tue, 22 Dec 2026 10:59:21 +0000 (UTC)",
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
-    "path": "raw/newsletters/the-neuron-2026-12-09-claude-gets-a-code-breaking-ban.md",
-    "chars": 18365
+    "path": "raw/newsletters/the-neuron-2026-12-22-anthropic-dropped-two-new-claude-models.md",
+    "chars": 16498
+  },
+  {
+    "id": "1a29f77cb1f344c6",
+    "newsletter": "data-elixir",
+    "subject": "Data Elixir - Issue 602",
+    "date": "Tue, 22 Dec 2026 20:35:57 +0000",
+    "from": "\"lon@dataelixir.com\" <lon@dataelixir.com>",
+    "path": "raw/newsletters/data-elixir-2026-12-22-data-elixir-issue-602.md",
+    "chars": 16053
   },
   {
     "id": "1a27e6c9fe41eb80",
@@ -151,5 +142,14 @@
     "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
     "path": "raw/newsletters/the-neuron-2026-12-16-anthropic-now-runs-eight-ai-agents-per-employee.md",
     "chars": 18437
+  },
+  {
+    "id": "1a2a25e3627c50da",
+    "newsletter": "the-neuron",
+    "subject": "😺 How GPT-Ada built an AI in 73 hours",
+    "date": "Wed, 23 Dec 2026 10:06:52 +0000 (UTC)",
+    "from": "The Neuron <theneuron@newsletter.theneurondaily.com>",
+    "path": "raw/newsletters/the-neuron-2026-12-23-how-gpt-ada-built-an-ai-in-73-hours.md",
+    "chars": 15746
   }
 ]
