@@ -1,7 +1,7 @@
 ---
 title: Agentic Knowledge Work
 created: 2026-07-30
-updated: 2026-12-21
+updated: 2026-12-28
 type: concept
 tags: [ai, llm, tooling, trend]
 sources: [raw/newsletters/latent-space-2026-07-28-codex-from-0-to-10m-users-building-chatgpt-work-akshay-nathan-openai.md, raw/newsletters/the-neuron-2026-07-28-nvidia-s-open-ai-counterpunch.md, raw/newsletters/ainews-2026-07-29-ainews-ai-is-eating-finance-aie-nyc-now-open.md]
@@ -51,6 +51,12 @@ Data Science Weekly's “Data Intelligence Engineer” framing adds the human ro
 Anthropic's internal platform reportedly ran about 43,000 agents simultaneously for 5,300 employees, with 100-agent teams reaching a target score around 10 times faster than 10-agent teams in one experiment. The same report describes 61,000 permission requests in a day and more agent output than an engineer could read in a week. The implication for knowledge work is clear: agent count is a poor productivity metric unless organizations also measure verified outcomes, review load, permission hygiene, and human takeover. [[anthropic]] [[agent-reliability-and-operations]] [raw/newsletters/the-neuron-2026-12-16-anthropic-now-runs-eight-ai-agents-per-employee.md]
 
 Live collaboration surfaces point in the same direction. OpenAI's Skydive and ChatGPT Live, plus Thinking Machines' Inkling Interaction, let users steer while agents watch, speak, or work on side tasks. This may reduce the friction of delegation, but faster actions increase the importance of visible state, approval gates, and checking the result before external effects. [[agent-experience]] [[browser-agents]] [raw/newsletters/the-neuron-2026-12-15-openai-launches-skydive-for-mac-control.md][raw/newsletters/the-neuron-2026-12-20-chatgpt-live-can-now-watch-and-respond.md]
+
+## December 2026: the ladder changes shape
+
+The latest workplace reporting suggests that AI may compress both entry-level work and middle-management layers. The sources report 29% fewer tech hires per quarter after some companies adopted GitHub Copilot, a 4.2% year-over-year employment decline among 22–25-year-olds in the most AI-exposed jobs versus 1.3% in the least exposed, and a 13% drop in first-quarter earnings for graduates in the most exposed fields. These are source-reported estimates with different methods, not a single causal result. [[workplace-ai-adoption]] [[ai-benchmarking]] [raw/newsletters/the-neuron-2026-12-27-ai-just-got-promoted-to-middle-management.md]
+
+The operating role may shift toward managing and checking agents: code-review requirements in entry-level tech postings reportedly rose from 7.8% in 2020 to 18.5% by mid-2026, while Anthropic's internal platform used an agent to coordinate database demand across teams. A durable adoption strategy therefore needs deliberate apprenticeship: let AI produce a model or draft, then have a junior worker challenge assumptions, defend the result, and catch seeded errors. [[agent-reliability-and-operations]] [raw/newsletters/the-neuron-2026-12-27-ai-just-got-promoted-to-middle-management.md]
 
 ## Links
 
