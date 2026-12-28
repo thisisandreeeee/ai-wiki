@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog. Every wiki page is listed under its type with a one-line summary.  
-> Last updated: 2026-12-21 | Total pages: 163
+> Last updated: 2026-12-28 | Total pages: 164
 
 ## Entities
 
@@ -177,3 +177,4 @@
 - [[weekly-briefing-2026-12-07]] — Weekly synthesis of frontier pacing proposals, proof-verification boundaries, open scientific models, offline health AI, nonprofit engineering, long-horizon evals, and post-quantum security.
 - [[weekly-briefing-2026-12-14]] — Weekly synthesis of formal verification at scale, medical-AI triage, portable agent context, open-weight economics, graded safety controls, and internal support-desk workflows.
 - [[weekly-briefing-2026-12-21]] — Weekly synthesis of agent-scale economics, live multimodal interfaces, AI-generated science conjectures, restricted cyber defense, and workplace judgment benchmarks.
+- [[weekly-briefing-2026-12-28]] — Weekly synthesis of private frontier research access, agent goal drift, bounded model-building loops, real-work benchmarking, laptop-scale models, and workplace apprenticeship.

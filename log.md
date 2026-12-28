@@ -268,3 +268,15 @@
 - `/home/janet/.hermes/venvs/ai-wiki/bin/python scripts/lint_wiki.py`: `OK: 163 wiki pages, 398 raw newsletter sources`.
 - `/home/janet/.hermes/venvs/ai-wiki/bin/python -m py_compile scripts/*.py`: passed with no output.
 
+## [2026-12-28] synthesize | Weekly newsletter batch
+
+- Fetched 17 Gmail newsletter items; 9 were new raw newsletter sources dated 2026-12-21 through 2026-12-27. Existing raw newsletter captures were restored unchanged; only the 9 new captures and refreshed manifest were retained.
+- New raw sources: `raw/newsletters/data-elixir-2026-12-22-data-elixir-issue-602.md`, `raw/newsletters/data-science-weekly-2026-12-24-data-science-weekly-issue-683.md`, `raw/newsletters/the-neuron-2026-12-21-claude-opus-will-block-ai-pretraining-research.md`, `raw/newsletters/the-neuron-2026-12-22-anthropic-dropped-two-new-claude-models.md`, `raw/newsletters/the-neuron-2026-12-23-how-gpt-ada-built-an-ai-in-73-hours.md`, `raw/newsletters/the-neuron-2026-12-24-want-50-off-3-months-of-neuron-academy.md`, `raw/newsletters/the-neuron-2026-12-24-your-laptop-may-match-fable-next-year.md`, `raw/newsletters/the-neuron-2026-12-25-merry-christmas-humans.md`, and `raw/newsletters/the-neuron-2026-12-27-ai-just-got-promoted-to-middle-management.md`.
+- Created `queries/weekly-briefing-2026-12-28.md`.
+- Updated `entities/anthropic.md`, `entities/openai.md`, `concepts/agentic-knowledge-work.md`, `concepts/ai-benchmarking.md`, `concepts/agent-reliability-and-operations.md`, `concepts/frontier-model-access-controls.md`, `concepts/recursive-self-improvement.md`, `concepts/local-llms.md`, and `index.md`.
+
+## [2026-12-28] lint | 0 issues found
+
+- `/home/janet/.hermes/venvs/ai-wiki/bin/python scripts/lint_wiki.py`: `OK: 164 wiki pages, 407 raw newsletter sources`.
+- `/home/janet/.hermes/venvs/ai-wiki/bin/python -m py_compile scripts/*.py`: passed with no output.
+

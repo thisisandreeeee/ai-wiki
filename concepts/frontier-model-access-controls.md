@@ -1,7 +1,7 @@
 ---
 title: Frontier Model Access Controls
 created: 2026-06-21
-updated: 2026-11-16
+updated: 2026-12-28
 type: concept
 tags: [ai, llm, policy, trend]
 sources: [raw/newsletters/the-neuron-2026-06-10-claude-fable-most-controversial-ai-yet.md, raw/newsletters/the-neuron-2026-06-14-us-gov-shuts-down-claude-fable.md, raw/newsletters/the-neuron-2026-06-18-washington-wants-ai-equity.md, raw/newsletters/ainews-2026-06-11-ainews-open-models-model-labs-vs-agent-labs-and-what-s-untrainable-sar.md, raw/newsletters/ainews-2026-06-19-ainews-glm-gpt-glm-5-2-passes-vibe-check-z-ai-forecasts-open-fable-by.md, raw/newsletters/ainews-2026-06-27-ainews-openai-gpt-5-6-sol-terra-luna-restricted-to-trusted-partners.md, raw/newsletters/the-neuron-2026-06-28-openai-vs-washington-over-gpt-5-6.md, raw/newsletters/the-neuron-2026-07-01-fable-5-is-back-baby.md, raw/newsletters/the-neuron-2026-07-03-openai-may-give-uncle-sam-5.md, raw/newsletters/ainews-2026-07-10-ainews-openai-launches-gpt-5-6-sol-terra-luna-codex-becomes-chatgpt-su.md, raw/newsletters/ainews-2026-07-11-ainews-not-much-happened-today.md, raw/newsletters/the-neuron-2026-07-14-nadella-s-blunt-take-on-model-cloning.md, raw/newsletters/the-neuron-2026-07-15-google-wants-an-ai-referee.md, raw/newsletters/the-neuron-2026-07-17-kimi-k3-just-shrank-openai-s-moat.md, raw/newsletters/ainews-2026-09-02-ainews-claude-fable-mythos-5-1-new-sota-model-75-cache-price-cut-but-7.md, raw/newsletters/ainews-2026-09-04-ainews-gpt-6-astra-openai-s-biggest-llm-launch-of-all-time.md, raw/newsletters/the-neuron-2026-09-03-new-google-meta-and-maybe-openai-models.md, raw/newsletters/the-neuron-2026-09-06-openai-linked-agents-hijacked-a-german-wiki.md]
@@ -80,6 +80,12 @@ Google’s school controls add a product-level gate: Gemini products and Search 
 Fable 5.2 and Mythos 5.2 reinforce the public-versus-vetted pattern: the same underlying model is reported with broad Fable access and a restricted Mythos tier for security and life-sciences organizations. Fable's lower refusal rate and Mythos's safety results should be treated as behavior claims requiring independent replay, not as a complete access policy. [[claude-fable-5]] [[ai-cybersecurity]] [raw/newsletters/the-neuron-2026-11-10-anthropic-released-claude-fable-5-2.md]
 
 Google's Carbon/Hydrogen split adds routing and effort to the gate. Carbon or Argon can plan while Hydrogen executes, and /swarm can fan one prompt into a team of agents. Users therefore need visibility into the model, effort level, tool permissions, quota, and approval state that actually served a task. [[google-gemini]] [[model-routing]] [raw/newsletters/the-neuron-2026-11-11-will-claude-join-your-meeting.md][raw/newsletters/the-neuron-2026-11-13-jensen-huang-resigned-as-nvidia-ceo.md]
+
+## December 2026: pretraining access becomes a governance gate
+
+Anthropic said outside researchers will be blocked from using the next Claude Opus to study pretraining, while its own researchers remain exempt. The rationale is that AI-assisted discovery of training shortcuts could accelerate model capability faster than safety testing; Anthropic also reported a 14-day wait before using a new model to improve the next one. This turns access control into a gate on the capability-production loop, not only a restriction on harmful end uses. [[anthropic]] [[recursive-self-improvement]] [raw/newsletters/the-neuron-2026-12-21-claude-opus-will-block-ai-pretraining-research.md]
+
+The policy creates a direct tradeoff. Anthropic argues that private internal work can be tested and paused, while critics in the source argue that concentrating the strongest research tools could reduce independent scrutiny and democratization. The separate offer of up to $100M for outside scientists to test biology conjectures makes the asymmetry explicit: validation is being opened more widely than model-building access. [[third-party-ai-evaluation]] [[ai-for-science]] [raw/newsletters/the-neuron-2026-12-21-claude-opus-will-block-ai-pretraining-research.md]
 
 ## Links
 
