@@ -275,3 +275,8 @@
 - Created `queries/weekly-briefing-2026-12-28.md`.
 - Updated `entities/anthropic.md`, `entities/openai.md`, `concepts/agentic-knowledge-work.md`, `concepts/ai-benchmarking.md`, `concepts/agent-reliability-and-operations.md`, `concepts/frontier-model-access-controls.md`, `concepts/recursive-self-improvement.md`, `concepts/local-llms.md`, and `index.md`.
 
+## [2026-12-28] lint | 0 issues found
+
+- `/home/janet/.hermes/venvs/ai-wiki/bin/python scripts/lint_wiki.py`: `OK: 164 wiki pages, 407 raw newsletter sources`.
+- `/home/janet/.hermes/venvs/ai-wiki/bin/python -m py_compile scripts/*.py`: passed with no output.
+
